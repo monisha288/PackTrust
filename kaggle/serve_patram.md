@@ -1,42 +1,28 @@
-# Serving Patram 1.5 on Kaggle (2x T4) for PackTrust
+# Serving Patram 1.5-7B on Kaggle (2x T4) for PackTrust
 
-**Status: UNTESTED by the author of this kit.** The Hugging Face model card could not be reached from
-the build environment, so confirm loading details at https://huggingface.co/bharatgenai/Patram1.5-7B.
+This is how the reported results were produced. Judges do **not** need a GPU: `python evaluate.py`
+replays the saved raw Patram outputs in `results/patram_cache.json`.
 
-1. Kaggle notebook -> Settings: Accelerator "GPU T4 x2", Internet ON.
-2. Accept the model licence on Hugging Face (the repo is gated). Create a read token and store it in
-   Kaggle -> Add-ons -> Secrets as `HF_TOKEN`.
-3. Cell 1:
-```python
-!pip -q install vllm
-import os
-from kaggle_secrets import UserSecretsClient
-os.environ["HF_TOKEN"] = UserSecretsClient().get_secret("HF_TOKEN")
-```
-4. Cell 2 (server in background; T4 has no bf16, so fp16):
-```python
-import subprocess
-srv = subprocess.Popen(["vllm","serve","bharatgenai/Patram1.5-7B","--trust-remote-code",
-    "--dtype","half","--tensor-parallel-size","2","--max-model-len","8192",
-    "--limit-mm-per-prompt","image=2","--port","8000"])
-```
-   Wait until `curl localhost:8000/v1/models` answers. If vLLM does not support the model class, use a small
-   FastAPI wrapper around `transformers` (`AutoModelForImageTextToText`, `trust_remote_code=True`, fp16,
-   `device_map="auto"`) exposing `POST /v1/chat/completions` in the OpenAI format. `packtrust/backends.py`
-   needs only that one endpoint.
-5. Cell 3 (public URL):
-```python
-!wget -q https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64 -O cf && chmod +x cf
-subprocess.Popen(["./cf","tunnel","--url","http://localhost:8000"])
-```
-   Copy the `https://....trycloudflare.com` URL from the output.
-6. On your laptop (Windows):
-```
-set VISION_BACKEND=patram
-set PATRAM_BASE_URL=https://<url>.trycloudflare.com/v1
-python evaluate.py --backend patram
-```
-   This runs all cases and writes `results/patram_cache.json`.
-7. Commit `results/`. Judges then run plain `python evaluate.py` offline.
+**Why Transformers and not vLLM.** Stock vLLM fails on this model
+(`'Patram15Processor' object has no attribute '_get_num_multimodal_tokens'`). The model repo's
+vLLM patch needs Docker, which Kaggle does not allow. So `serve_patram.py` loads the model with
+Transformers 4.57.x (fp16, `device_map="auto"` across both T4s) and exposes one OpenAI-style
+endpoint, `POST /v1/chat/completions`, which is all `packtrust/backends.py` uses.
 
-Never commit the tunnel URL or HF token.
+## Steps
+1. Accept the licence at https://huggingface.co/bharatgenai/Patram1.5-7B (gated model).
+2. Create a Hugging Face **Read** token. Store it in Kaggle -> Add-ons -> Secrets as `HF_TOKEN`.
+   Never commit it.
+3. New Kaggle notebook: Accelerator **GPU T4 x2**, Internet **ON**.
+4. Upload this repo as a Kaggle dataset. Paste `serve_patram.py` into one cell and append the
+   evaluation lines shown at its end (point `cwd` at the copied repo).
+5. **Save Version -> Save & Run All (Commit).** Interactive sessions reset and lose the server;
+   a committed run does not.
+6. Download `results/patram_cache.json` and the other `results/` files from the run output, and
+   commit them.
+
+Notes: `transformers` must be `>=4.57,<5` (newer versions fail with
+`Unexpected keyword argument image_use_col_tokens`). Evaluate on localhost inside Kaggle, because
+Cloudflare quick tunnels time out at ~100 s (502 errors).
+
+Never commit the HF token or any tunnel URL.

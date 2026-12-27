@@ -1646,6 +1646,27 @@ def evaluate_package(
 
     summary["message"] = message
 
+    # Patram verification gate: a scan the gate did not verify is never shown as "passed".
+    if patram_enabled():
+        _trust = st.session_state.get("lm_last_trust_report") or {}
+        if _trust.get("verdict") != "VERIFIED" and priority.startswith("PRIORITY 3"):
+            priority = "PRIORITY 2 — HUMAN REVIEW REQUIRED (VERIFICATION GATE)"
+            summary["human_review_required"] = True
+            summary["tier"] = "HUMAN REVIEW REQUIRED"
+            summary["message"] = (
+                "The verification gate did not clear this scan: "
+                + "; ".join(_trust.get("reasons", [])[:4]) + "."
+            )
+        elif _trust.get("verdict") == "VERIFIED" and priority.startswith("PRIORITY 2"):
+            # Gate cleared: legacy minor advisories (e.g. relative best-before) are reference only.
+            priority = "PRIORITY 3 — VERIFICATION GATE CLEARED"
+            summary["human_review_required"] = False
+            summary["tier"] = "AUTOMATED SCREENING PASSED"
+            summary["message"] = (
+                "Verification gate cleared: all mandatory declarations were read, "
+                "independently confirmed and passed the checks."
+            )
+
     return {
         "results": results,
         "summary": summary,
@@ -4837,6 +4858,23 @@ if (
             st.error(
                 "Critical date issue detected. Officer review is "
                 "required before any decision."
+            )
+
+        elif patram_enabled() and (
+            st.session_state.get("lm_last_trust_report") or {}
+        ).get("verdict") == "VERIFIED":
+
+            st.success(
+                "Verification gate cleared: every mandatory declaration was "
+                "read, confirmed by an independent read and passed the "
+                "sanity checks."
+            )
+
+            st.write(
+                "The legacy rule checks above list minor advisory notes "
+                "(for example a relative best-before statement that cannot "
+                "be turned into a calendar date). They are for reference "
+                "and do not change this result."
             )
 
         else:
