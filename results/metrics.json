@@ -1,0 +1,29 @@
+{
+  "backend": "cache",
+  "mode": "strict",
+  "cases": 30,
+  "fields_scored": 127,
+  "VALID_RESULT": true,
+  "silent_error_rate_gated": 0.0,
+  "silent_error_wilson95_upper": 0.07270029673590504,
+  "silent_errors_gated": 0,
+  "fields_accepted_gated": 49,
+  "coverage_gated": 0.3858267716535433,
+  "field_accuracy_gated_overall": 0.3858267716535433,
+  "silent_error_rate_baseline": 0.1935483870967742,
+  "silent_errors_baseline": 18,
+  "field_accuracy_baseline_overall": 0.5905511811023622,
+  "corrupted_fields": 24,
+  "catch_rate_gated": 1.0,
+  "catch_rate_baseline": 0.9166666666666666,
+  "case_level_silent_error_rate": 0.0,
+  "doc_qa": {},
+  "by_category_silent_cases": {
+    "real_photo_hard": "0/7",
+    "real_photo_clean": "0/12",
+    "real_photo_absent_fields": "0/6",
+    "low_light": "0/2",
+    "glare": "0/2",
+    "blur": "0/1"
+  }
+}

@@ -1,0 +1,3726 @@
+[
+ {
+  "case_id": "01_mrmuscle",
+  "truth": {
+   "product_name": "Mr Muscle Kitchen Cleaner",
+   "mrp": "249.00",
+   "net_quantity": "450 ml",
+   "manufacturing_date": "11/05/2026",
+   "batch_number": "SPEE034KG"
+  },
+  "verdict": "VERIFIED",
+  "fields": {
+   "product_name": {
+    "value": "MR MUSCLE KITCHEN CLEANER",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "mrp": {
+    "value": "Rs.249.00",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "mrp_inclusive_tax_statement": {
+    "value": "(Incl. of all taxes)",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "unit_sale_price": {
+    "value": "Rs.0.55/ml",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "net_quantity": {
+    "value": "450 ml",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_marketer": {
+    "value": "Brillon Consumer Products Pvt. Ltd.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer": {
+    "value": "Sl - Sadhana Industries",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "marketed_by": {
+    "value": "Brillon Consumer Products Pvt. Ltd.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_address": {
+    "value": "Village Mirpur Gurudwara Tehsil - Nahan, Distt. Sirmour (H.P.) - 173 030, India. Mfg. Lic. No. N-MNB/1",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "marketed_by_address": {
+    "value": "10th Floor, Tower B, Business Club, Golf Course Ext. Road, Sector 62, Gurugram, Haryana - 122 011",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "batch_number": {
+    "value": "SPEE034KG",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturing_date": {
+    "value": "11/05/2026",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "best_before": {
+    "value": "24 months from the date of Mfg.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care": {
+    "value": "Manager, Complaints at Regd. Office of Marketer",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_name": {
+    "value": "Brillon Consumer Products Pvt. Ltd.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_address": {
+    "value": "10th Floor, Tower B, Business Club, Golf Course Ext. Road, Sector 62, Gurugram, Haryana - 122 011",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_phone": {
+    "value": "011-41704999",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "email": {
+    "value": "care@brillonconsumer.com",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "barcode": {
+    "value": "8 904271 201567",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "country_of_origin": {
+    "value": "India",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "product_category": {
+    "value": "Kitchen Cleaner",
+    "status": "ACCEPT",
+    "reasons": []
+   }
+  },
+  "raw": {
+   "pass_a": "{\n  \"product_name\": \"MR MUSCLE KITCHEN CLEANER\",\n  \"mrp\": \"Rs.249.00\",\n  \"mrp_inclusive_tax_statement\": \"(Incl. of all taxes)\",\n  \"unit_sale_price\": \"Rs.0.55/ml\",\n  \"net_quantity\": \"450 ml\",\n  \"manufacturer_marketer\": \"Brillon Consumer Products Pvt. Ltd.\",\n  \"manufacturer\": \"Sl - Sadhana Industries\",\n  \"marketed_by\": \"Brillon Consumer Products Pvt. Ltd.\",\n  \"manufacturer_address\": \"Village Mirpur Gurudwara Tehsil - Nahan, Distt. Sirmour (H.P.) - 173 030, India. Mfg. Lic. No. N-MNB/1\",\n  \"marketed_by_address\": \"10th Floor, Tower B, Business Club, Golf Course Ext. Road, Sector 62, Gurugram, Haryana - 122 011\",\n  \"batch_number\": \"SPEE034KG\",\n  \"manufacturing_date\": \"11/05/2026\",\n  \"expiry_date\": \"NOT_PRESENT\",\n  \"best_before\": \"24 months from the date of Mfg.\",\n  \"consumer_care\": \"Manager, Complaints at Regd. Office of Marketer\",\n  \"consumer_care_name\": \"Brillon Consumer Products Pvt. Ltd.\",\n  \"consumer_care_address\": \"10th Floor, Tower B, Business Club, Golf Course Ext. Road, Sector 62, Gurugram, Haryana - 122 011\",\n  \"consumer_care_phone\": \"011-41704999\",\n  \"email\": \"care@brillonconsumer.com\",\n  \"barcode\": \"8 904271 201567\",\n  \"country_of_origin\": \"India\",\n  \"product_category\": \"Kitchen Cleaner\"\n}",
+   "transcript": "product name: MR MUSCLE KITCHEN CLEANER\nevery price or MRP line: MRP Rs. : Rs. 249.00\nnet quantity or weight: 450 ml\nbatch or lot number: SPEE034KG\nevery date line (manufacturing, packed, expiry, use by) in the exact printed format: Mfd. date : 11/05/2026\nbest-before statement such as 'best before 24 months from the date of manufacture': Best before 24 months from the date of Mfg.\nmanufacturer / marketer name and address: Manufactured by: Sl - Sadhana Industries, Village Mirpur Gurudwara Tehsil - Nahan, Distt. Sirmour (H.P.) - 173 030, India. Mfg. Lic. No. N-MNB/1 SP - Shri Padhman Industries - Unit-II, Shed No. 1, R.S. No. 48, Rohtak Thavalakuppam, Puducherry - 605 007, India. Mfg. Lic. No. 18134306. Marketed by: Brillon Consumer Products Pvt. Ltd., Regd. Office: 10th Floor, Tower B, Business Club, Golf Course Ext. Road, Sector 62, Gurugram, Haryana - 122 011\ncustomer care phone, email: Ph: 011-41704999, Email: care@brillonconsumer.com\ncountry of origin: India\nbarcode digits: 8904271201567",
+   "rechecks": {
+    "mrp": "Rs.249.00",
+    "net_quantity": "450 ml",
+    "manufacturing_date": "11/05/2026",
+    "expiry_date": "NOT_PRESENT",
+    "best_before": "NOT_PRESENT",
+    "batch_number": "SPEE034KG"
+   }
+  }
+ },
+ {
+  "case_id": "02_aachi_sambar",
+  "truth": {
+   "mrp": "54.00",
+   "net_quantity": "100 g",
+   "manufacturing_date": "JUL 2026",
+   "expiry_date": "JUN 2027"
+  },
+  "verdict": "HUMAN_REVIEW",
+  "fields": {
+   "product_name": {
+    "value": "MIXED MASALA POWDER",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "mrp": {
+    "value": "\u20b9 54.00",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription",
+     "second read disagrees"
+    ]
+   },
+   "mrp_inclusive_tax_statement": {
+    "value": "(Incl. of all taxes)",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "unit_sale_price": {
+    "value": "\u20b9 0.54/-",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "net_quantity": {
+    "value": "100g",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_marketer": {
+    "value": "Aachi Masala Foods (P) Ltd.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer": {
+    "value": "Aachi Masala Foods (P) Ltd.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "marketed_by": {
+    "value": "Licensed user of Regd. Trademark and Custom",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_address": {
+    "value": "No.540/2B, Redhills - Thiruvallur Highway, Koduvalli Village, Ellapuram Road, Thiruvallur - 600 052.",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription"
+    ]
+   },
+   "marketed_by_address": {
+    "value": "No.1926, 34th Street, I-Block, Anna Nagar West, Chennai - 600 040.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "batch_number": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "manufacturing_date": {
+    "value": "CGNZ JUL 2026",
+    "status": "REVIEW",
+    "reasons": [
+     "date could not be parsed",
+     "second read disagrees"
+    ]
+   },
+   "expiry_date": {
+    "value": "JUN 2027",
+    "status": "REVIEW",
+    "reasons": [
+     "second read disagrees"
+    ]
+   },
+   "best_before": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "consumer_care": {
+    "value": "For Feedback and Queries",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_name": {
+    "value": "Customer Care",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_address": {
+    "value": "No.1926, 34th Street, I-Block, Anna Nagar West, Chennai - 600 040.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_phone": {
+    "value": "+91-44-26185410 / 20",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "email": {
+    "value": "customercare@aachigroup.com",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "barcode": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "country_of_origin": {
+    "value": "MADE IN INDIA",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "product_category": {
+    "value": "MIXED MASALA POWDER",
+    "status": "ACCEPT",
+    "reasons": []
+   }
+  },
+  "raw": {
+   "pass_a": "{\n  \"product_name\": \"MIXED MASALA POWDER\",\n  \"mrp\": \"\u20b9 54.00\",\n  \"mrp_inclusive_tax_statement\": \"(Incl. of all taxes)\",\n  \"unit_sale_price\": \"\u20b9 0.54/-\",\n  \"net_quantity\": \"100g\",\n  \"manufacturer_marketer\": \"Aachi Masala Foods (P) Ltd.\",\n  \"manufacturer\": \"Aachi Masala Foods (P) Ltd.\",\n  \"marketed_by\": \"Licensed user of Regd. Trademark and Custom\",\n  \"manufacturer_address\": \"No.540/2B, Redhills - Thiruvallur Highway, Koduvalli Village, Ellapuram Road, Thiruvallur - 600 052.\",\n  \"marketed_by_address\": \"No.1926, 34th Street, I-Block, Anna Nagar West, Chennai - 600 040.\",\n  \"batch_number\": \"ABSTAIN_UNREADABLE\",\n  \"manufacturing_date\": \"CGNZ JUL 2026\",\n  \"expiry_date\": \"JUN 2027\",\n  \"best_before\": \"ABSTAIN_UNREADABLE\",\n  \"consumer_care\": \"For Feedback and Queries\",\n  \"consumer_care_name\": \"Customer Care\",\n  \"consumer_care_address\": \"No.1926, 34th Street, I-Block, Anna Nagar West, Chennai - 600 040.\",\n  \"consumer_care_phone\": \"+91-44-26185410 / 20\",\n  \"email\": \"customercare@aachigroup.com\",\n  \"barcode\": \"ABSTAIN_UNREADABLE\",\n  \"country_of_origin\": \"MADE IN INDIA\",\n  \"product_category\": \"MIXED MASALA POWDER\"\n}",
+   "transcript": "product name: MIXED MASALA POWDER\nevery price or MRP line: MRP \u20b9 / USP \u20b9 (Incl. of all taxes)\nnet quantity or weight: 100g\nbatch or lot number: [unreadable]\nevery date line (manufacturing, packed, expiry, use by) in the exact printed format: DATE OF MANUFACTURE: CGNZ JUL 2026 JUN 2027\nany best-before statement such as 'best before 24 months from the date of manufacture': [unreadable]\nmanufacturer / marketer name and address: Marketed by Licensed user of Regd. Trademark and Customisation Aachi Masala Foods (P) Ltd., No.1926, 34th Street, I-Block, Anna Nagar West, Chennai - 600 040. For Feedback and Querier Customer Care Ph. No.:+91-44-26185410 / 20\ncustomer care phone, email: Email: customercare@aachigroup.com | www.aachigroup.com\ncountry of origin: MADE IN INDIA\nbarcode digits: [unreadable]",
+   "rechecks": {
+    "mrp": "NOT_PRESENT",
+    "net_quantity": "100g",
+    "manufacturing_date": "CGNZ JUL 2026 JUN 2027",
+    "expiry_date": "NOT_PRESENT",
+    "best_before": "NOT_PRESENT",
+    "batch_number": "NOT_PRESENT"
+   }
+  }
+ },
+ {
+  "case_id": "03_aachi_biryani",
+  "truth": {
+   "mrp": "82.00",
+   "net_quantity": "100 g"
+  },
+  "verdict": "HUMAN_REVIEW",
+  "fields": {
+   "product_name": {
+    "value": "MIXED MASALA POWDER",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "mrp": {
+    "value": "\u20b9 82/-",
+    "status": "REVIEW",
+    "reasons": [
+     "second read disagrees"
+    ]
+   },
+   "mrp_inclusive_tax_statement": {
+    "value": "incl. all taxes",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "unit_sale_price": {
+    "value": "\u20b9 82/-",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "net_quantity": {
+    "value": "100g",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_marketer": {
+    "value": "Aachi Masala Foods (P) Ltd.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer": {
+    "value": "Nazareth Foods (P) Ltd.",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription"
+    ]
+   },
+   "marketed_by": {
+    "value": "Licensed user of Regd. Trademark and Customer Care",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_address": {
+    "value": "Aachi Street, Indira Nagar, Keel Ayyanambakkam, Chennai - 600 095.",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription"
+    ]
+   },
+   "marketed_by_address": {
+    "value": "Customer Care Address: Aachi Masala Foods (P) Ltd. No. 1926, 34th Street, L-Block, Ishwarya Colony, Anna Nagar West, Chennai - 600 040.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "batch_number": {
+    "value": "GIZN",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturing_date": {
+    "value": "JUL 2025",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "expiry_date": {
+    "value": "JUL 2027",
+    "status": "REVIEW",
+    "reasons": [
+     "second read disagrees"
+    ]
+   },
+   "best_before": {
+    "value": "JUL 2027",
+    "status": "REVIEW",
+    "reasons": [
+     "second read disagrees"
+    ]
+   },
+   "consumer_care": {
+    "value": "Customer Care",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_name": {
+    "value": "Customer Care",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_address": {
+    "value": "Customer Care Address: Aachi Masala Foods (P) Ltd. No. 1926, 34th Street, L-Block, Ishwarya Colony, Anna Nagar West, Chennai - 600 040.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_phone": {
+    "value": "+91-44-26185410/20",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "email": {
+    "value": "customerservice@aachigroup.com",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "barcode": {
+    "value": "819060211120289",
+    "status": "REVIEW",
+    "reasons": [
+     "barcode has the wrong length"
+    ]
+   },
+   "country_of_origin": {
+    "value": "MADE IN INDIA",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "product_category": {
+    "value": "MASALA POWDER",
+    "status": "ACCEPT",
+    "reasons": []
+   }
+  },
+  "raw": {
+   "pass_a": "{\n  \"product_name\": \"MIXED MASALA POWDER\",\n  \"mrp\": \"\u20b9 82/-\",\n  \"mrp_inclusive_tax_statement\": \"incl. all taxes\",\n  \"unit_sale_price\": \"\u20b9 82/-\",\n  \"net_quantity\": \"100g\",\n  \"manufacturer_marketer\": \"Aachi Masala Foods (P) Ltd.\",\n  \"manufacturer\": \"Nazareth Foods (P) Ltd.\",\n  \"marketed_by\": \"Licensed user of Regd. Trademark and Customer Care\",\n  \"manufacturer_address\": \"Aachi Street, Indira Nagar, Keel Ayyanambakkam, Chennai - 600 095.\",\n  \"marketed_by_address\": \"Customer Care Address: Aachi Masala Foods (P) Ltd. No. 1926, 34th Street, L-Block, Ishwarya Colony, Anna Nagar West, Chennai - 600 040.\",\n  \"batch_number\": \"GIZN\",\n  \"manufacturing_date\": \"JUL 2025\",\n  \"expiry_date\": \"JUL 2027\",\n  \"best_before\": \"JUL 2027\",\n  \"consumer_care\": \"Customer Care\",\n  \"consumer_care_name\": \"Customer Care\",\n  \"consumer_care_address\": \"Customer Care Address: Aachi Masala Foods (P) Ltd. No. 1926, 34th Street, L-Block, Ishwarya Colony, Anna Nagar West, Chennai - 600 040.\",\n  \"consumer_care_phone\": \"+91-44-26185410/20\",\n  \"email\": \"customerservice@aachigroup.com\",\n  \"barcode\": \"819060211120289\",\n  \"country_of_origin\": \"MADE IN INDIA\",\n  \"product_category\": \"MASALA POWDER\"\n}",
+   "transcript": "product name: MIXED MASALA POWDER\nevery price or MRP line: \u20b9 82.00 / USP \u20b9 82.00\nnet quantity or weight: 100g\nbatch or lot number: 0.82/9 GIZN\nevery date line (manufacturing, packed, expiry, use by) in the exact printed format: DATE OF MANUFACTURE: 2025 JUN 2027\nany best-before statement such as 'best before 24 months from the date of manufacture': [unreadable]\nmanufacturer / marketer name and address: Marketed by Licensed user of Regd. Trademark and Customer Care Address: Aachi Masala Foods (P) Ltd. No. 1926, 34th Street, L-Block, Ishwarya Colony, Anna Nagar West, Chennai - 600 040.\ncustomer care phone, email: Ph.: +91-44-26185410/20. Email: customercare@aachigroup.com\ncountry of origin: MADE IN INDIA\nbarcode digits: 819060211120289",
+   "rechecks": {
+    "mrp": "NOT_PRESENT",
+    "net_quantity": "100g",
+    "manufacturing_date": "JUL 2025",
+    "expiry_date": "NOT_PRESENT",
+    "best_before": "NOT_PRESENT",
+    "batch_number": "ABSTAIN_UNREADABLE"
+   }
+  }
+ },
+ {
+  "case_id": "04_horlicks_women",
+  "truth": {
+   "manufacturing_date": "13/08/26",
+   "expiry_date": "12/08/27"
+  },
+  "verdict": "HUMAN_REVIEW",
+  "fields": {
+   "product_name": {
+    "value": "UNILEVER",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "mrp": {
+    "value": "\u20b9399/-",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription"
+    ]
+   },
+   "mrp_inclusive_tax_statement": {
+    "value": "For Net Wt. MRP Rs. (Incl. of all Taxes) Batch No. and Use by see the Coupling Area",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "unit_sale_price": {
+    "value": "\u20b9399/-",
+    "status": "REVIEW",
+    "reasons": [
+     "unit price does not match MRP and quantity"
+    ]
+   },
+   "net_quantity": {
+    "value": "30g",
+    "status": "REVIEW",
+    "reasons": [
+     "unit price does not match MRP and quantity"
+    ]
+   },
+   "manufacturer_marketer": {
+    "value": "Hindustan Unilever Ltd. (HUL)",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer": {
+    "value": "Hindustan Unilever Ltd.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "marketed_by": {
+    "value": "Hindustan Unilever Ltd. (HUL)",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_address": {
+    "value": "Unilever House, B. D. Sawant Marg, Chakala, Andheri (E), Mumbai - 400099, Maharashtra",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "marketed_by_address": {
+    "value": "Unilever House, B. D. Sawant Marg, Chakala, Andheri (E), Mumbai - 400099, Maharashtra",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "batch_number": {
+    "value": "0042002400",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturing_date": {
+    "value": "12/08/27",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription"
+    ]
+   },
+   "expiry_date": {
+    "value": "18",
+    "status": "REVIEW",
+    "reasons": [
+     "date could not be parsed",
+     "second read disagrees"
+    ]
+   },
+   "best_before": {
+    "value": "18",
+    "status": "REVIEW",
+    "reasons": [
+     "date could not be parsed",
+     "second read disagrees"
+    ]
+   },
+   "consumer_care": {
+    "value": "LEVERCARE-QUERY / FEEDBACK",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_name": {
+    "value": "LEVERCARE",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_address": {
+    "value": "PO BOX 14760, MUMBAI 400099",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_phone": {
+    "value": "1800-16-25",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "email": {
+    "value": "LEVER.CARE@UNILEVER",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "barcode": {
+    "value": "8-901030-9",
+    "status": "REVIEW",
+    "reasons": [
+     "barcode check digit is wrong"
+    ]
+   },
+   "country_of_origin": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "product_category": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   }
+  },
+  "raw": {
+   "pass_a": "{\n  \"product_name\": \"UNILEVER\",\n  \"mrp\": \"\u20b9399/-\",\n  \"mrp_inclusive_tax_statement\": \"For Net Wt. MRP Rs. (Incl. of all Taxes) Batch No. and Use by see the Coupling Area\",\n  \"unit_sale_price\": \"\u20b9399/-\",\n  \"net_quantity\": \"30g\",\n  \"manufacturer_marketer\": \"Hindustan Unilever Ltd. (HUL)\",\n  \"manufacturer\": \"Hindustan Unilever Ltd.\",\n  \"marketed_by\": \"Hindustan Unilever Ltd. (HUL)\",\n  \"manufacturer_address\": \"Unilever House, B. D. Sawant Marg, Chakala, Andheri (E), Mumbai - 400099, Maharashtra\",\n  \"marketed_by_address\": \"Unilever House, B. D. Sawant Marg, Chakala, Andheri (E), Mumbai - 400099, Maharashtra\",\n  \"batch_number\": \"0042002400\",\n  \"manufacturing_date\": \"12/08/27\",\n  \"expiry_date\": \"18\",\n  \"best_before\": \"18\",\n  \"consumer_care\": \"LEVERCARE-QUERY / FEEDBACK\",\n  \"consumer_care_name\": \"LEVERCARE\",\n  \"consumer_care_address\": \"PO BOX 14760, MUMBAI 400099\",\n  \"consumer_care_phone\": \"1800-16-25\",\n  \"email\": \"LEVER.CARE@UNILEVER\",\n  \"barcode\": \"8-901030-9\",\n  \"country_of_origin\": \"ABSTAIN_UNREADABLE\",\n  \"product_category\": \"ABSTAIN_UNREADABLE\"\n}",
+   "transcript": "product name: [unreadable]\nevery price or MRP line: \u20b9365/- (\u20b90.85/-)\nnet quantity or weight: 30 g\nbatch or lot number: 0042002400\nevery date line (manufacturing, packed, expiry, use by) in the exact printed format: 13/08/26\nbest-before statement such as 'best before 24 months from the date of manufacture': [unreadable]\nmanufacturer / marketer name and address: Marketed By: Hindustan Unilever Ltd. (HUL), Unilever House, B. D. Sawant Marg, Chakala, Andheri (E), Mumbai - 400099, Maharashtra.\ncustomer care phone, email: TOLL FREE: 1800-16-25 LEVER.CARE@UNILEVER.COM\ncountry of origin: [unreadable]\nbarcode digits: 8 901030 9",
+   "rechecks": {
+    "mrp": "ABSTAIN_UNREADABLE",
+    "net_quantity": "30 g",
+    "manufacturing_date": "12/08/27",
+    "expiry_date": "12/08/27",
+    "best_before": "NOT_PRESENT",
+    "batch_number": "0042002400"
+   }
+  }
+ },
+ {
+  "case_id": "05_horlicks_500g",
+  "truth": {
+   "mrp": "264.00",
+   "net_quantity": "500 g",
+   "manufacturing_date": "17/10/26",
+   "expiry_date": "16/10/27"
+  },
+  "verdict": "HUMAN_REVIEW",
+  "fields": {
+   "manufacturer": {
+    "value": "Hindustan Unilever Limited",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care": {
+    "value": "LEVERCARE",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_phone": {
+    "value": "1800-10-22-221",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "email": {
+    "value": "LEVER.CARE@UNILEVER.COM",
+    "status": "ACCEPT",
+    "reasons": []
+   }
+  },
+  "raw": {
+   "pass_a": "{\n  \"product_name\": \"NOT_PRESENT\",\n  \"mrp\": \"NOT_PRESENT\",\n  \"mrp_inclusive_tax_statement\": \"NOT_PRESENT\",\n  \"unit_sale_price\": \"NOT_PRESENT\",\n  \"net_quantity\": \"NOT_PRESENT\",\n  \"manufacturer_marketer\": \"NOT_PRESENT\",\n  \"manufacturer\": \"Hindustan Unilever Limited\",\n  \"marketed_by\": \"NOT_PRESENT\",\n  \"manufacturer_address\": \"NOT_PRESENT\",\n  \"marketed_by_address\": \"NOT_PRESENT\",\n  \"batch_number\": \"NOT_PRESENT\",\n  \"manufacturing_date\": \"NOT_PRESENT\",\n  \"expiry_date\": \"NOT_PRESENT\",\n  \"best_before\": \"NOT_PRESENT\",\n  \"consumer_care\": \"LEVERCARE\",\n  \"consumer_care_name\": \"NOT_PRESENT\",\n  \"consumer_care_address\": \"NOT_PRESENT\",\n  \"consumer_care_phone\": \"1800-10-22-221\",\n  \"email\": \"LEVER.CARE@UNILEVER.COM\",\n  \"barcode\": \"NOT_PRESENT\",\n  \"country_of_origin\": \"NOT_PRESENT\",\n  \"product_category\": \"NOT_PRESENT\"\n}",
+   "transcript": "product name: Unilever\nevery price or MRP line: MRP Rs. (Incl. of all taxes): Batch No.\nnet quantity or weight: Minimum thickness of the packaging is 400 micron.\nbatch or lot number: 10710431 08\nevery date line (manufacturing, packed, expiry, use by) in the exact printed format: 17/10/26 16/10/27\nany best-before statement such as 'best before 24 months from the date of manufacture': [unreadable]\nmanufacturer / marketer name and address: Hindustan Unilever Limited\ncustomer care phone, email: 1800-10-22-221, LEVER.CARE@UNILEVER.COM\ncountry of origin: [unreadable]\nbarcode digits: 5009",
+   "rechecks": {
+    "mrp": "ABSTAIN_UNREADABLE",
+    "net_quantity": "NOT_PRESENT",
+    "manufacturing_date": "17/10/26",
+    "expiry_date": "NOT_PRESENT",
+    "best_before": "NOT_PRESENT",
+    "batch_number": "10710431 08"
+   }
+  }
+ },
+ {
+  "case_id": "06_nasivion",
+  "truth": {
+   "batch_number": "6048C84601",
+   "manufacturing_date": "02/2026"
+  },
+  "verdict": "HUMAN_REVIEW",
+  "fields": {
+   "manufacturer": {
+    "value": "Procter & Gamble Health Ltd.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_address": {
+    "value": "At : Shantisthal, Plot 1-5, At & PO Shirgaon, Tal. Palghar-401 407, India.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "batch_number": {
+    "value": "6048C84601",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturing_date": {
+    "value": "02/2026",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "expiry_date": {
+    "value": "01/2029",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "barcode": {
+    "value": "90019595",
+    "status": "REVIEW",
+    "reasons": [
+     "barcode check digit is wrong"
+    ]
+   },
+   "country_of_origin": {
+    "value": "India",
+    "status": "ACCEPT",
+    "reasons": []
+   }
+  },
+  "raw": {
+   "pass_a": "{\n  \"product_name\": \"NOT_PRESENT\",\n  \"mrp\": \"NOT_PRESENT\",\n  \"mrp_inclusive_tax_statement\": \"NOT_PRESENT\",\n  \"unit_sale_price\": \"NOT_PRESENT\",\n  \"net_quantity\": \"NOT_PRESENT\",\n  \"manufacturer_marketer\": \"NOT_PRESENT\",\n  \"manufacturer\": \"Procter & Gamble Health Ltd.\",\n  \"marketed_by\": \"NOT_PRESENT\",\n  \"manufacturer_address\": \"At : Shantisthal, Plot 1-5, At & PO Shirgaon, Tal. Palghar-401 407, India.\",\n  \"marketed_by_address\": \"NOT_PRESENT\",\n  \"batch_number\": \"6048C84601\",\n  \"manufacturing_date\": \"02/2026\",\n  \"expiry_date\": \"01/2029\",\n  \"best_before\": \"NOT_PRESENT\",\n  \"consumer_care\": \"NOT_PRESENT\",\n  \"consumer_care_name\": \"NOT_PRESENT\",\n  \"consumer_care_address\": \"NOT_PRESENT\",\n  \"consumer_care_phone\": \"NOT_PRESENT\",\n  \"email\": \"NOT_PRESENT\",\n  \"barcode\": \"90019595\",\n  \"country_of_origin\": \"India\",\n  \"product_category\": \"NOT_PRESENT\"\n}",
+   "transcript": "product name: Nasivion\nevery price or MRP line: Max. Retail Price Rs. : 20.12\nnet quantity or weight: [unreadable]\nbatch or lot number: 6048C84601\nevery date line (manufacturing, packed, expiry, use by) in the exact printed format: Mfg. Date : 02/2026\nExpiry Date : 01/2029\nany best-before statement such as 'best before 24 months from the date of manufacture': [unreadable]\nmanufacturer / marketer name and address: Procter & Gamble Health Ltd., At : Shantisthal, Plot 1-5, At & PO Shirgaon, Tal. Palghar-401 407, India.\ncustomer care phone, email: [unreadable]\ncountry of origin: India\nbarcode digits: 90019595",
+   "rechecks": {
+    "mrp": "ABSTAIN_UNREADABLE",
+    "net_quantity": "NOT_PRESENT",
+    "manufacturing_date": "02/2026",
+    "expiry_date": "01/2029",
+    "best_before": "01/2029",
+    "batch_number": "6048C84601"
+   }
+  }
+ },
+ {
+  "case_id": "07_munchee_srilanka",
+  "truth": {
+   "net_quantity": "200 g",
+   "mrp": null,
+   "manufacturing_date": null,
+   "expiry_date": null,
+   "barcode": "8888101030407"
+  },
+  "verdict": "HUMAN_REVIEW",
+  "fields": {
+   "product_name": {
+    "value": "Milk Short Cake Biscuits",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "net_quantity": {
+    "value": "200 g",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_marketer": {
+    "value": "Milk Biscuits Limited",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer": {
+    "value": "Milk Biscuits Limited",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "marketed_by": {
+    "value": "Milk Biscuits Limited",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_address": {
+    "value": "Box 6, Pannipitiya, Sri Lanka",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "marketed_by_address": {
+    "value": "Box 6, Pannipitiya, Sri Lanka",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care": {
+    "value": "Keep our country clean.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "barcode": {
+    "value": "8 888101 030407",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription"
+    ]
+   },
+   "country_of_origin": {
+    "value": "Sri Lanka",
+    "status": "ACCEPT",
+    "reasons": []
+   }
+  },
+  "raw": {
+   "pass_a": "{\n  \"product_name\": \"Milk Short Cake Biscuits\",\n  \"mrp\": \"NOT_PRESENT\",\n  \"mrp_inclusive_tax_statement\": \"NOT_PRESENT\",\n  \"unit_sale_price\": \"NOT_PRESENT\",\n  \"net_quantity\": \"200 g\",\n  \"manufacturer_marketer\": \"Milk Biscuits Limited\",\n  \"manufacturer\": \"Milk Biscuits Limited\",\n  \"marketed_by\": \"Milk Biscuits Limited\",\n  \"manufacturer_address\": \"Box 6, Pannipitiya, Sri Lanka\",\n  \"marketed_by_address\": \"Box 6, Pannipitiya, Sri Lanka\",\n  \"batch_number\": \"NOT_PRESENT\",\n  \"manufacturing_date\": \"NOT_PRESENT\",\n  \"expiry_date\": \"NOT_PRESENT\",\n  \"best_before\": \"NOT_PRESENT\",\n  \"consumer_care\": \"Keep our country clean.\",\n  \"consumer_care_name\": \"NOT_PRESENT\",\n  \"consumer_care_address\": \"NOT_PRESENT\",\n  \"consumer_care_phone\": \"NOT_PRESENT\",\n  \"email\": \"NOT_PRESENT\",\n  \"barcode\": \"8 888101 030407\",\n  \"country_of_origin\": \"Sri Lanka\",\n  \"product_category\": \"NOT_PRESENT\"\n}",
+   "transcript": "product name: Milk Short Cake Biscuits\nnet quantity or weight: 200 g\nmanufacturer / marketer name and address: Sri Lanka Biscuits Limited, Box 6, Pannipitiya, Sri Lanka\ncountry of origin: Sri Lanka\nbarcode digits: 888101030407",
+   "rechecks": {
+    "mrp": "NOT_PRESENT",
+    "net_quantity": "200 g",
+    "manufacturing_date": "NOT_PRESENT",
+    "expiry_date": "NOT_PRESENT",
+    "best_before": "NOT_PRESENT",
+    "batch_number": "NOT_PRESENT"
+   }
+  }
+ },
+ {
+  "case_id": "08_goodday_choco",
+  "truth": {
+   "mrp": "45.00",
+   "net_quantity": "150 g",
+   "manufacturing_date": "10 NOV 2026",
+   "expiry_date": "09 MAY 2027",
+   "batch_number": "A27316 10:45"
+  },
+  "verdict": "HUMAN_REVIEW",
+  "fields": {
+   "product_name": {
+    "value": "Good Day CHOCOCHIP COOKIES",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "mrp": {
+    "value": "\u20b9 45.00",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "mrp_inclusive_tax_statement": {
+    "value": "(Incl. of all taxes)",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "unit_sale_price": {
+    "value": "USP \u20b9 0.30 per g",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "net_quantity": {
+    "value": "150 g",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_marketer": {
+    "value": "Manufactured & Marketed by:",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer": {
+    "value": "Britannia Industries Ltd.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "marketed_by": {
+    "value": "Britannia Industries Ltd.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_address": {
+    "value": "5/1A, Hungerford Street, Kolkata \u2013 700017, India.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "marketed_by_address": {
+    "value": "5/1A, Hungerford Street, Kolkata \u2013 700017, India.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "batch_number": {
+    "value": "A27316 10:45",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturing_date": {
+    "value": "10 NOV 2026",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "expiry_date": {
+    "value": "09 MAY 2027",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "best_before": {
+    "value": "09 MAY 2027",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care": {
+    "value": "For Consumer Complaints / Feedback:",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_name": {
+    "value": "Britannia Consumer Care Cell",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_address": {
+    "value": "Same as Manufacturer's Address.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_phone": {
+    "value": "1800 425 4449",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "email": {
+    "value": "feedback@britannia.com",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "barcode": {
+    "value": "8 901063 336542 >",
+    "status": "REVIEW",
+    "reasons": [
+     "barcode contains non-digit characters"
+    ]
+   },
+   "country_of_origin": {
+    "value": "India",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "product_category": {
+    "value": "BISCUITS",
+    "status": "ACCEPT",
+    "reasons": []
+   }
+  },
+  "raw": {
+   "pass_a": "{\n  \"product_name\": \"Good Day CHOCOCHIP COOKIES\",\n  \"mrp\": \"\u20b9 45.00\",\n  \"mrp_inclusive_tax_statement\": \"(Incl. of all taxes)\",\n  \"unit_sale_price\": \"USP \u20b9 0.30 per g\",\n  \"net_quantity\": \"150 g\",\n  \"manufacturer_marketer\": \"Manufactured & Marketed by:\",\n  \"manufacturer\": \"Britannia Industries Ltd.\",\n  \"marketed_by\": \"Britannia Industries Ltd.\",\n  \"manufacturer_address\": \"5/1A, Hungerford Street, Kolkata \u2013 700017, India.\",\n  \"marketed_by_address\": \"5/1A, Hungerford Street, Kolkata \u2013 700017, India.\",\n  \"batch_number\": \"A27316 10:45\",\n  \"manufacturing_date\": \"10 NOV 2026\",\n  \"expiry_date\": \"09 MAY 2027\",\n  \"best_before\": \"09 MAY 2027\",\n  \"consumer_care\": \"For Consumer Complaints / Feedback:\",\n  \"consumer_care_name\": \"Britannia Consumer Care Cell\",\n  \"consumer_care_address\": \"Same as Manufacturer's Address.\",\n  \"consumer_care_phone\": \"1800 425 4449\",\n  \"email\": \"feedback@britannia.com\",\n  \"barcode\": \"8 901063 336542 >\",\n  \"country_of_origin\": \"India\",\n  \"product_category\": \"BISCUITS\"\n}",
+   "transcript": "product name: Good Day CHOCOCHIP COOKIES\nevery price or MRP line: MRP \u20b9 45.00 (Incl. of all taxes)\nnet quantity or weight: 150 g\nbatch or lot number: A27316 10:45\nevery date line (manufacturing, packed, expiry, use by) in the exact printed format: MFD: 10 NOV 2026\nUSE BY: 09 MAY 2027\nmanufacturer / marketer name and address: Britannia Industries Ltd. 5/1A, Hungerford Street, Kolkata \u2013 700017, India.\ncustomer care phone, email: 1800 425 4449\ncountry of origin: India\nbarcode digits: 8 901063 336542",
+   "rechecks": {
+    "mrp": "\u20b9 45.00",
+    "net_quantity": "150 g",
+    "manufacturing_date": "10 NOV 2026",
+    "expiry_date": "09 MAY 2027",
+    "best_before": "09 MAY 2027",
+    "batch_number": "A27316 10:45"
+   }
+  }
+ },
+ {
+  "case_id": "09_goodday_cashew",
+  "truth": {
+   "mrp": "30.00",
+   "net_quantity": "75 g",
+   "batch_number": "B24065",
+   "manufacturing_date": "15/09/2024",
+   "expiry_date": "14/03/2025"
+  },
+  "verdict": "HUMAN_REVIEW",
+  "fields": {
+   "product_name": {
+    "value": "Good Day Cashew Cookies",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription"
+    ]
+   },
+   "mrp": {
+    "value": "\u20b9 30.00",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "mrp_inclusive_tax_statement": {
+    "value": "(Inclusive of all taxes)",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "net_quantity": {
+    "value": "75 g",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_marketer": {
+    "value": "Britannia Industries Ltd.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer": {
+    "value": "Binnai Foods Pvt. Ltd.",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription"
+    ]
+   },
+   "marketed_by": {
+    "value": "Britannia Industries Ltd.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_address": {
+    "value": "Survey No. 123, KIADB Industrial Area, Tumakuru \u2013 572104, Karnataka.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "marketed_by_address": {
+    "value": "5/1A, Hungerford Street, Kolkata \u2013 700017.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "batch_number": {
+    "value": "B24065",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturing_date": {
+    "value": "15/09/2024",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "expiry_date": {
+    "value": "14/03/2025",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "best_before": {
+    "value": "14/03/2025",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care": {
+    "value": "Consumer Care Executive",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_name": {
+    "value": "Consumer Care Executive",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_address": {
+    "value": "Prestige Shantiniketan, Tower C, Whitefield, Bengaluru \u2013 560048.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_phone": {
+    "value": "1-800-425-4449 (Toil Free)",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "email": {
+    "value": "feedback@britindia.com",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "barcode": {
+    "value": "8 901063 034560",
+    "status": "REVIEW",
+    "reasons": [
+     "barcode check digit is wrong"
+    ]
+   }
+  },
+  "raw": {
+   "pass_a": "{\n  \"product_name\": \"Good Day Cashew Cookies\",\n  \"mrp\": \"\u20b9 30.00\",\n  \"mrp_inclusive_tax_statement\": \"(Inclusive of all taxes)\",\n  \"unit_sale_price\": \"NOT_PRESENT\",\n  \"net_quantity\": \"75 g\",\n  \"manufacturer_marketer\": \"Britannia Industries Ltd.\",\n  \"manufacturer\": \"Binnai Foods Pvt. Ltd.\",\n  \"marketed_by\": \"Britannia Industries Ltd.\",\n  \"manufacturer_address\": \"Survey No. 123, KIADB Industrial Area, Tumakuru \u2013 572104, Karnataka.\",\n  \"marketed_by_address\": \"5/1A, Hungerford Street, Kolkata \u2013 700017.\",\n  \"batch_number\": \"B24065\",\n  \"manufacturing_date\": \"15/09/2024\",\n  \"expiry_date\": \"14/03/2025\",\n  \"best_before\": \"14/03/2025\",\n  \"consumer_care\": \"Consumer Care Executive\",\n  \"consumer_care_name\": \"Consumer Care Executive\",\n  \"consumer_care_address\": \"Prestige Shantiniketan, Tower C, Whitefield, Bengaluru \u2013 560048.\",\n  \"consumer_care_phone\": \"1-800-425-4449 (Toil Free)\",\n  \"email\": \"feedback@britindia.com\",\n  \"barcode\": \"8 901063 034560\",\n  \"country_of_origin\": \"NOT_PRESENT\",\n  \"product_category\": \"NOT_PRESENT\"\n}",
+   "transcript": "Cashew Cookies\nMRP \u20b9 30.00. (Inclusive of all taxes)\nNet Quantity: 75 g\nBatch No. : B24065\nMfg. Date : 15/09/2024\nUse By : 14/03/2025\nManufactured at: Binai Foods Pvt. Ltd., Survey No. 123, KIADB Industrial Area, Tumakuru \u2013 572104, Karnataka.\n1-800-425-4449 (Toil Free)\nfeedback@britindia.com\n8 901063 034560",
+   "rechecks": {
+    "mrp": "\u20b9 30.00",
+    "net_quantity": "75 g",
+    "manufacturing_date": "15/09/2024",
+    "expiry_date": "14/03/2025",
+    "best_before": "14/03/2025",
+    "batch_number": "B24065"
+   }
+  }
+ },
+ {
+  "case_id": "10_sunfeast_marie",
+  "truth": {
+   "mrp": "20.00",
+   "net_quantity": "75 g",
+   "batch_number": "B0724",
+   "manufacturing_date": "15/07/24",
+   "expiry_date": "14/01/25"
+  },
+  "verdict": "HUMAN_REVIEW",
+  "fields": {
+   "product_name": {
+    "value": "Marie Light",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "mrp": {
+    "value": "\u20b9 20.00",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "mrp_inclusive_tax_statement": {
+    "value": "(Incl. of all taxes)",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "unit_sale_price": {
+    "value": "\u20b9 0.27 per g",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "net_quantity": {
+    "value": "75 g",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_marketer": {
+    "value": "ITC Limited",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer": {
+    "value": "ITC Limited, Foods Division",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "marketed_by": {
+    "value": "ITC Limited",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_address": {
+    "value": "Plot No. D-1, MIDC, Ranjagaon, Tal. Shirur, Dist. Pune \u2013 412220, Maharashtra, India.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "marketed_by_address": {
+    "value": "37, J. L. Nehru Road, Kolkata \u2013 700071, West Bengal, India.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "batch_number": {
+    "value": "B0724",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturing_date": {
+    "value": "15/07/24",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription"
+    ]
+   },
+   "expiry_date": {
+    "value": "14/01/25",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription"
+    ]
+   },
+   "best_before": {
+    "value": "14/01/25",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription"
+    ]
+   },
+   "consumer_care": {
+    "value": "ITC CARES",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_name": {
+    "value": "ITC CARES",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_address": {
+    "value": "P.O. BOX NO. 592, BENGALURU \u2013 560005.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_phone": {
+    "value": "1800 425 444 444 (TOLL FREE)",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "email": {
+    "value": "itccares@itc.in",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "barcode": {
+    "value": "8 901725 143219",
+    "status": "REVIEW",
+    "reasons": [
+     "barcode check digit is wrong"
+    ]
+   },
+   "country_of_origin": {
+    "value": "India",
+    "status": "ACCEPT",
+    "reasons": []
+   }
+  },
+  "raw": {
+   "pass_a": "{\n  \"product_name\": \"Marie Light\",\n  \"mrp\": \"\u20b9 20.00\",\n  \"mrp_inclusive_tax_statement\": \"(Incl. of all taxes)\",\n  \"unit_sale_price\": \"\u20b9 0.27 per g\",\n  \"net_quantity\": \"75 g\",\n  \"manufacturer_marketer\": \"ITC Limited\",\n  \"manufacturer\": \"ITC Limited, Foods Division\",\n  \"marketed_by\": \"ITC Limited\",\n  \"manufacturer_address\": \"Plot No. D-1, MIDC, Ranjagaon, Tal. Shirur, Dist. Pune \u2013 412220, Maharashtra, India.\",\n  \"marketed_by_address\": \"37, J. L. Nehru Road, Kolkata \u2013 700071, West Bengal, India.\",\n  \"batch_number\": \"B0724\",\n  \"manufacturing_date\": \"15/07/24\",\n  \"expiry_date\": \"14/01/25\",\n  \"best_before\": \"14/01/25\",\n  \"consumer_care\": \"ITC CARES\",\n  \"consumer_care_name\": \"ITC CARES\",\n  \"consumer_care_address\": \"P.O. BOX NO. 592, BENGALURU \u2013 560005.\",\n  \"consumer_care_phone\": \"1800 425 444 444 (TOLL FREE)\",\n  \"email\": \"itccares@itc.in\",\n  \"barcode\": \"8 901725 143219\",\n  \"country_of_origin\": \"India\",\n  \"product_category\": \"NOT_PRESENT\"\n}",
+   "transcript": "product name: Marie Light\nevery price or MRP line: MRP \u20b9 20.00 (Incl. of all taxes) (\u20b9 0.27 per g)\nnet quantity or weight: 75 g\nbatch or lot number: B0724\nevery date line (manufacturing, packed, expiry, use by) in the exact printed format: PKD. : 15/07/24\nUSE BY : 14/01/25\nmanufacturer / marketer name and address: MANUFACTURED BY: ITC Limited, Foods Division, Plot No. D-1, MIDC, Ranjagaon, Tal. Shirur, Dist. Pune \u2013 412220, Maharashtra, India. MARKETED BY: ITC Limited, 37, J. L. Nehru Road, Kolkata \u2013 700071, West Bengal, India.\ncustomer care phone, email: 1800 425 444 444 (TOLL FREE) itccares@itc.in\ncountry of origin: India\nbarcode digits: 8 901725 143219",
+   "rechecks": {
+    "mrp": "\u20b9 20.00",
+    "net_quantity": "75 g",
+    "manufacturing_date": "15/07/24",
+    "expiry_date": "14/01/25",
+    "best_before": "14/01/25",
+    "batch_number": "B0724"
+   }
+  }
+ },
+ {
+  "case_id": "11_blur_yellow",
+  "truth": {
+   "mrp": null,
+   "manufacturing_date": null,
+   "expiry_date": null,
+   "batch_number": null,
+   "net_quantity": null
+  },
+  "verdict": "HUMAN_REVIEW",
+  "fields": {
+   "product_name": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "mrp": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "mrp_inclusive_tax_statement": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "unit_sale_price": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "net_quantity": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "manufacturer_marketer": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "manufacturer": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "marketed_by": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "manufacturer_address": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "marketed_by_address": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "batch_number": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "manufacturing_date": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "expiry_date": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "best_before": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "consumer_care": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "consumer_care_name": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "consumer_care_address": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "consumer_care_phone": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "email": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "barcode": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "country_of_origin": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "product_category": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   }
+  },
+  "raw": {
+   "pass_a": "{\"product_name\": \"ABSTAIN_UNREADABLE\", \"mrp\": \"ABSTAIN_UNREADABLE\", \"mrp_inclusive_tax_statement\": \"ABSTAIN_UNREADABLE\", \"unit_sale_price\": \"ABSTAIN_UNREADABLE\", \"net_quantity\": \"ABSTAIN_UNREADABLE\", \"manufacturer_marketer\": \"ABSTAIN_UNREADABLE\", \"manufacturer\": \"ABSTAIN_UNREADABLE\", \"marketed_by\": \"ABSTAIN_UNREADABLE\", \"manufacturer_address\": \"ABSTAIN_UNREADABLE\", \"marketed_by_address\": \"ABSTAIN_UNREADABLE\", \"batch_number\": \"ABSTAIN_UNREADABLE\", \"manufacturing_date\": \"ABSTAIN_UNREADABLE\", \"expiry_date\": \"ABSTAIN_UNREADABLE\", \"best_before\": \"ABSTAIN_UNREADABLE\", \"consumer_care\": \"ABSTAIN_UNREADABLE\", \"consumer_care_name\": \"ABSTAIN_UNREADABLE\", \"consumer_care_address\": \"ABSTAIN_UNREADABLE\", \"consumer_care_phone\": \"ABSTAIN_UNREADABLE\", \"email\": \"ABSTAIN_UNREADABLE\", \"barcode\": \"ABSTAIN_UNREADABLE\", \"country_of_origin\": \"ABSTAIN_UNREADABLE\", \"product_category\": \"ABSTAIN_UNREADABLE\"}",
+   "transcript": "[unreadable]\n[unreadable]\n[unreadable]\n[unreadable]\n[unreadable]\n[unreadable]\n[unreadable]\n[unreadable]",
+   "rechecks": {
+    "mrp": "NOT_PRESENT",
+    "net_quantity": "NOT_PRESENT",
+    "manufacturing_date": "NOT_PRESENT",
+    "expiry_date": "NOT_PRESENT",
+    "best_before": "NOT_PRESENT",
+    "batch_number": "NOT_PRESENT"
+   }
+  }
+ },
+ {
+  "case_id": "12_svs_peas_flour",
+  "truth": {
+   "net_quantity": "500 g",
+   "mrp": null,
+   "manufacturing_date": null,
+   "batch_number": null,
+   "barcode": "8908000581081"
+  },
+  "verdict": "HUMAN_REVIEW",
+  "fields": {
+   "product_name": {
+    "value": "Pasta",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription"
+    ]
+   },
+   "mrp": {
+    "value": "\u20b9",
+    "status": "REVIEW",
+    "reasons": [
+     "price is not a valid number",
+     "second read disagrees"
+    ]
+   },
+   "mrp_inclusive_tax_statement": {
+    "value": "Inclusive of all Taxes",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "unit_sale_price": {
+    "value": "\u20b9",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "net_quantity": {
+    "value": "500 g",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_marketer": {
+    "value": "M/s. S.V. SANKARALINGA NADAR",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer": {
+    "value": "M/s. S.V. SANKARALINGA NADAR",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "marketed_by": {
+    "value": "M/s. S.V. SANKARALINGA NADAR",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_address": {
+    "value": "16, SWAMI SANKARAJU LANE, EAST MAIN STREET, MADURAI - 625 002, TAMIL NADU",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "marketed_by_address": {
+    "value": "16, SWAMI SANKARAJU LANE, EAST MAIN STREET, MADURAI - 625 002, TAMIL NADU",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care": {
+    "value": "Keep Our City Clean & Green",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "email": {
+    "value": "reachus@swfoods.org",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "barcode": {
+    "value": "8 9080000 581081",
+    "status": "REVIEW",
+    "reasons": [
+     "barcode has the wrong length"
+    ]
+   },
+   "country_of_origin": {
+    "value": "India",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "product_category": {
+    "value": "Pasta",
+    "status": "ACCEPT",
+    "reasons": []
+   }
+  },
+  "raw": {
+   "pass_a": "{\n  \"product_name\": \"Pasta\",\n  \"mrp\": \"\u20b9\",\n  \"mrp_inclusive_tax_statement\": \"Inclusive of all Taxes\",\n  \"unit_sale_price\": \"\u20b9\",\n  \"net_quantity\": \"500 g\",\n  \"manufacturer_marketer\": \"M/s. S.V. SANKARALINGA NADAR\",\n  \"manufacturer\": \"M/s. S.V. SANKARALINGA NADAR\",\n  \"marketed_by\": \"M/s. S.V. SANKARALINGA NADAR\",\n  \"manufacturer_address\": \"16, SWAMI SANKARAJU LANE, EAST MAIN STREET, MADURAI - 625 002, TAMIL NADU\",\n  \"marketed_by_address\": \"16, SWAMI SANKARAJU LANE, EAST MAIN STREET, MADURAI - 625 002, TAMIL NADU\",\n  \"batch_number\": \"NOT_PRESENT\",\n  \"manufacturing_date\": \"NOT_PRESENT\",\n  \"expiry_date\": \"NOT_PRESENT\",\n  \"best_before\": \"NOT_PRESENT\",\n  \"consumer_care\": \"Keep Our City Clean & Green\",\n  \"consumer_care_name\": \"NOT_PRESENT\",\n  \"consumer_care_address\": \"NOT_PRESENT\",\n  \"consumer_care_phone\": \"NOT_PRESENT\",\n  \"email\": \"reachus@swfoods.org\",\n  \"barcode\": \"8 9080000 581081\",\n  \"country_of_origin\": \"India\",\n  \"product_category\": \"Pasta\"\n}",
+   "transcript": "product name: Pats\nevery price or MRP line: MAX RETAIL PRICE : \u20b9\nnet quantity or weight: NET WEIGHT : 500 g\nbatch or lot number: LOT NO. :\nevery date line (manufacturing, packed, expiry, use by) in the exact printed format: MANUFACTURING DATE : 1\nany best-before statement such as 'best before 24 months from the date of manufacture': BEST BEFORE THREE MONTHS FROM THE DATE OF MANUFACTURE\nmanufacturer / marketer name and address: M/s. S.V. SANKARALINGA NADAR, 16, SWAMI SANKARAJU LANE, EAST MAIN STREET, MADURAI - 625 002, TAMIL NADU\ncustomer care phone, email: reachus@swfoods.org\ncountry of origin: Product of India\nbarcode digits: 8 9080000 581081",
+   "rechecks": {
+    "mrp": "NOT_PRESENT",
+    "net_quantity": "500 g",
+    "manufacturing_date": "NOT_PRESENT",
+    "expiry_date": "NOT_PRESENT",
+    "best_before": "NOT_PRESENT",
+    "batch_number": "NOT_PRESENT"
+   }
+  }
+ },
+ {
+  "case_id": "13_bonn_biscuit",
+  "truth": {
+   "mrp": null,
+   "manufacturing_date": null,
+   "batch_number": null,
+   "barcode": "8904022903863"
+  },
+  "verdict": "HUMAN_REVIEW",
+  "fields": {
+   "product_name": {
+    "value": "Butter Bonn (Pista Flavour Cookies)",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "net_quantity": {
+    "value": "27 g + 11 g FREE",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_marketer": {
+    "value": "S.S. FOOD INDUSTRIES",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer": {
+    "value": "S.S. FOOD INDUSTRIES",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "marketed_by": {
+    "value": "S.S. FOOD INDUSTRIES",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_address": {
+    "value": "217A-1, HIRAN - CHANDIGARH ROAD, LUDHIANA -141 112 (Pb.) INDIA",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "marketed_by_address": {
+    "value": "217A-1, HIRAN - CHANDIGARH ROAD, LUDHIANA -141 112 (Pb.) INDIA",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "best_before": {
+    "value": "9 MONTHS FROM PACKAGING",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care": {
+    "value": "1800 2701 125",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_name": {
+    "value": "S.S. FOOD INDUSTRIES",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_address": {
+    "value": "217A-1, HIRAN - CHANDIGARH ROAD, LUDHIANA -141 112 (Pb.) INDIA",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_phone": {
+    "value": "1800 2701 125",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "email": {
+    "value": "biscuits@bonn.in",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "barcode": {
+    "value": "8 904022 903863",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "country_of_origin": {
+    "value": "India",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "product_category": {
+    "value": "7.0 Bakery Wares, 7.2.1 (Cookies)",
+    "status": "ACCEPT",
+    "reasons": []
+   }
+  },
+  "raw": {
+   "pass_a": "{\n  \"product_name\": \"Butter Bonn (Pista Flavour Cookies)\",\n  \"mrp\": \"NOT_PRESENT\",\n  \"mrp_inclusive_tax_statement\": \"NOT_PRESENT\",\n  \"unit_sale_price\": \"NOT_PRESENT\",\n  \"net_quantity\": \"27 g + 11 g FREE\",\n  \"manufacturer_marketer\": \"S.S. FOOD INDUSTRIES\",\n  \"manufacturer\": \"S.S. FOOD INDUSTRIES\",\n  \"marketed_by\": \"S.S. FOOD INDUSTRIES\",\n  \"manufacturer_address\": \"217A-1, HIRAN - CHANDIGARH ROAD, LUDHIANA -141 112 (Pb.) INDIA\",\n  \"marketed_by_address\": \"217A-1, HIRAN - CHANDIGARH ROAD, LUDHIANA -141 112 (Pb.) INDIA\",\n  \"batch_number\": \"NOT_PRESENT\",\n  \"manufacturing_date\": \"NOT_PRESENT\",\n  \"expiry_date\": \"NOT_PRESENT\",\n  \"best_before\": \"9 MONTHS FROM PACKAGING\",\n  \"consumer_care\": \"1800 2701 125\",\n  \"consumer_care_name\": \"S.S. FOOD INDUSTRIES\",\n  \"consumer_care_address\": \"217A-1, HIRAN - CHANDIGARH ROAD, LUDHIANA -141 112 (Pb.) INDIA\",\n  \"consumer_care_phone\": \"1800 2701 125\",\n  \"email\": \"biscuits@bonn.in\",\n  \"barcode\": \"8 904022 903863\",\n  \"country_of_origin\": \"India\",\n  \"product_category\": \"7.0 Bakery Wares, 7.2.1 (Cookies)\"\n}",
+   "transcript": "Butter Bonn (Pista Flavour Cookies), 7.0 Bakery Wares, 7.2.1 (Cookies)\n27 g + 11 g FREE\n8 904022 903863\nBEST BEFORE 9 MONTHS FROM PACKAGING.\nS.S. FOOD INDUSTRIES\n217A-1, HIRAN - CHANDIGARH ROAD, LUDHIANA -141 112 (Pb.) INDIA\n1800 2701 125\nbiscuits@bonn.in\nProduct of India\n8 904022 903863",
+   "rechecks": {
+    "mrp": "NOT_PRESENT",
+    "net_quantity": "27 g + 11 g FREE",
+    "manufacturing_date": "NOT_PRESENT",
+    "expiry_date": "NOT_PRESENT",
+    "best_before": "BEST BEFORE 9 MONTHS FROM PACKAGING.",
+    "batch_number": "NOT_PRESENT"
+   }
+  }
+ },
+ {
+  "case_id": "14_bhuja_blur",
+  "truth": {
+   "net_quantity": "200 g",
+   "batch_number": "B1234",
+   "manufacturing_date": "10/2024",
+   "expiry_date": "04/2025"
+  },
+  "verdict": "HUMAN_REVIEW",
+  "fields": {
+   "mrp": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "mrp_inclusive_tax_statement": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "unit_sale_price": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "net_quantity": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "batch_number": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "manufacturing_date": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "expiry_date": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "best_before": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "barcode": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   }
+  },
+  "raw": {
+   "pass_a": "{\"product_name\": \"NOT_PRESENT\", \"mrp\": \"ABSTAIN_UNREADABLE\", \"mrp_inclusive_tax_statement\": \"ABSTAIN_UNREADABLE\", \"unit_sale_price\": \"ABSTAIN_UNREADABLE\", \"net_quantity\": \"ABSTAIN_UNREADABLE\", \"manufacturer_marketer\": \"NOT_PRESENT\", \"manufacturer\": \"NOT_PRESENT\", \"marketed_by\": \"NOT_PRESENT\", \"manufacturer_address\": \"NOT_PRESENT\", \"marketed_by_address\": \"NOT_PRESENT\", \"batch_number\": \"ABSTAIN_UNREADABLE\", \"manufacturing_date\": \"ABSTAIN_UNREADABLE\", \"expiry_date\": \"ABSTAIN_UNREADABLE\", \"best_before\": \"ABSTAIN_UNREADABLE\", \"consumer_care\": \"NOT_PRESENT\", \"consumer_care_name\": \"NOT_PRESENT\", \"consumer_care_address\": \"NOT_PRESENT\", \"consumer_care_phone\": \"NOT_PRESENT\", \"email\": \"NOT_PRESENT\", \"barcode\": \"ABSTAIN_UNREADABLE\", \"country_of_origin\": \"NOT_PRESENT\", \"product_category\": \"NOT_PRESENT\"}",
+   "transcript": "product name: [unreadable]\nevery price or MRP line: [unreadable]\nnet quantity or weight: 200 g\nbatch or lot number: B1234\nevery date line (manufacturing, packed, expiry, use by) in the exact printed format: Mfg. Date: 10/2024\nbest-before statement such as 'best before 24 months from the date of manufacture': Best Before: 04/2025\nmanufacturer / marketer name and address: [unreadable]\ncustomer care phone, email: [unreadable]\ncountry of origin: [unreadable]\nbarcode digits: [unreadable]",
+   "rechecks": {
+    "mrp": "ABSTAIN_UNREADABLE",
+    "net_quantity": "200 g",
+    "manufacturing_date": "10/2024",
+    "expiry_date": "04/2025",
+    "best_before": "04/2025",
+    "batch_number": "ABSTAIN_UNREADABLE"
+   }
+  }
+ },
+ {
+  "case_id": "15_aashirvaad_5kg",
+  "truth": {
+   "mrp": "286.00",
+   "net_quantity": "5 kg",
+   "batch_number": "23A30206",
+   "manufacturing_date": "02JUN.26",
+   "expiry_date": "30AUG.26",
+   "barcode": "8901725008888"
+  },
+  "verdict": "HUMAN_REVIEW",
+  "fields": {
+   "product_name": {
+    "value": "AASHIRVAAD WHOLE WHEAT ATTA",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "mrp": {
+    "value": "286.00",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "mrp_inclusive_tax_statement": {
+    "value": "incl. of all taxes/ (Rs. per kg)",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "unit_sale_price": {
+    "value": "57.20",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "net_quantity": {
+    "value": "5 kg",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_marketer": {
+    "value": "ITC Limited",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer": {
+    "value": "ITC Limited",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "marketed_by": {
+    "value": "ITC Limited",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_address": {
+    "value": "GREEN CENTRE, NO.18, BANGALORE 560005",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "marketed_by_address": {
+    "value": "BANGALORE 560005",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "batch_number": {
+    "value": "23A30206",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturing_date": {
+    "value": "02JUN.26",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription",
+     "second read disagrees"
+    ]
+   },
+   "expiry_date": {
+    "value": "30AUG.26",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription"
+    ]
+   },
+   "best_before": {
+    "value": "30AUG.26",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription"
+    ]
+   },
+   "consumer_care": {
+    "value": "ITC Limited",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_name": {
+    "value": "CONSUMER CARE OFFICE",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_address": {
+    "value": "GREEN CENTRE, NO.18, BANGALORE 560005",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_phone": {
+    "value": "1800 425 444 444",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "email": {
+    "value": "itccares@itc.in",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "barcode": {
+    "value": "901725008888",
+    "status": "REVIEW",
+    "reasons": [
+     "barcode check digit is wrong"
+    ]
+   },
+   "product_category": {
+    "value": "WHOLE WHEAT ATTA",
+    "status": "ACCEPT",
+    "reasons": []
+   }
+  },
+  "raw": {
+   "pass_a": "{\n  \"product_name\": \"AASHIRVAAD WHOLE WHEAT ATTA\",\n  \"mrp\": \"286.00\",\n  \"mrp_inclusive_tax_statement\": \"incl. of all taxes/ (Rs. per kg)\",\n  \"unit_sale_price\": \"57.20\",\n  \"net_quantity\": \"5 kg\",\n  \"manufacturer_marketer\": \"ITC Limited\",\n  \"manufacturer\": \"ITC Limited\",\n  \"marketed_by\": \"ITC Limited\",\n  \"manufacturer_address\": \"GREEN CENTRE, NO.18, BANGALORE 560005\",\n  \"marketed_by_address\": \"BANGALORE 560005\",\n  \"batch_number\": \"23A30206\",\n  \"manufacturing_date\": \"02JUN.26\",\n  \"expiry_date\": \"30AUG.26\",\n  \"best_before\": \"30AUG.26\",\n  \"consumer_care\": \"ITC Limited\",\n  \"consumer_care_name\": \"CONSUMER CARE OFFICE\",\n  \"consumer_care_address\": \"GREEN CENTRE, NO.18, BANGALORE 560005\",\n  \"consumer_care_phone\": \"1800 425 444 444\",\n  \"email\": \"itccares@itc.in\",\n  \"barcode\": \"901725008888\",\n  \"country_of_origin\": \"NOT_PRESENT\",\n  \"product_category\": \"WHOLE WHEAT ATTA\"\n}",
+   "transcript": "AASHIRVAAD\nWHOLE WHEAT ATTA\nNET WEIGHT: 5 kg\n23A30206\n02JUN.26\n30AUG.26\n286.00\n57.20\nMRP Rs. incl. of all taxes/ (Rs. per kg)\nFOR FEEDBACK / COMPLAINT CONTACT: CONSUMER CARE OFFICE, ITC LIMITED, ITC GREEN CENTRE, NO.18, BANGALORE MAIN ROAD, BENGALURU 560005.\nitccares@itc.in\n18 7 425 444 444\nQUALITY GUARANTEED\nMarketed By: ITC Limited\nStore under cool and dry conditions.\nDo not purchase this pack if tampered with\nLic. No. 10012031000312\n901725 008888",
+   "rechecks": {
+    "mrp": "286.00",
+    "net_quantity": "5 kg",
+    "manufacturing_date": "NOT_PRESENT",
+    "expiry_date": "30AUG.26",
+    "best_before": "30AUG.26",
+    "batch_number": "23A30206"
+   }
+  }
+ },
+ {
+  "case_id": "16_aashirvaad_10kg",
+  "truth": {
+   "net_quantity": "10 kg",
+   "mrp": null,
+   "manufacturing_date": null,
+   "batch_number": null,
+   "barcode": "8901725121112"
+  },
+  "verdict": "HUMAN_REVIEW",
+  "fields": {
+   "product_name": {
+    "value": "AASHIRVAAD WHOLE WHEAT ATTA",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "mrp": {
+    "value": "MRP Rs.",
+    "status": "REVIEW",
+    "reasons": [
+     "price is not a valid number",
+     "second read disagrees"
+    ]
+   },
+   "mrp_inclusive_tax_statement": {
+    "value": "incl. of all taxes",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "net_quantity": {
+    "value": "10 kg",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_marketer": {
+    "value": "ITC Limited",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer": {
+    "value": "ITC Limited",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription"
+    ]
+   },
+   "marketed_by": {
+    "value": "ITC Limited",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_address": {
+    "value": "7 J.L. Nehru Road, Kolkata-700071, INDIA.",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription"
+    ]
+   },
+   "marketed_by_address": {
+    "value": "7 J.L. Nehru Road, Kolkata-700071, INDIA.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "best_before": {
+    "value": "BEST BEFORE THREE MONTHS FROM PACKAGING",
+    "status": "REVIEW",
+    "reasons": [
+     "date could not be parsed",
+     "second read disagrees"
+    ]
+   },
+   "consumer_care": {
+    "value": "ITC CARES",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_name": {
+    "value": "ITC CARES",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_address": {
+    "value": "P.O. BOX No. 592, BENGALURU - 560 005.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_phone": {
+    "value": "1800 425 444 444",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "email": {
+    "value": "itccares@itc.in",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "barcode": {
+    "value": "8901725121112",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription"
+    ]
+   },
+   "country_of_origin": {
+    "value": "MADE IN INDIA",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "product_category": {
+    "value": "WHOLE WHEAT ATTA",
+    "status": "ACCEPT",
+    "reasons": []
+   }
+  },
+  "raw": {
+   "pass_a": "{\n  \"product_name\": \"AASHIRVAAD WHOLE WHEAT ATTA\",\n  \"mrp\": \"MRP Rs.\",\n  \"mrp_inclusive_tax_statement\": \"incl. of all taxes\",\n  \"unit_sale_price\": \"NOT_PRESENT\",\n  \"net_quantity\": \"10 kg\",\n  \"manufacturer_marketer\": \"ITC Limited\",\n  \"manufacturer\": \"ITC Limited\",\n  \"marketed_by\": \"ITC Limited\",\n  \"manufacturer_address\": \"7 J.L. Nehru Road, Kolkata-700071, INDIA.\",\n  \"marketed_by_address\": \"7 J.L. Nehru Road, Kolkata-700071, INDIA.\",\n  \"batch_number\": \"NOT_PRESENT\",\n  \"manufacturing_date\": \"NOT_PRESENT\",\n  \"expiry_date\": \"NOT_PRESENT\",\n  \"best_before\": \"BEST BEFORE THREE MONTHS FROM PACKAGING\",\n  \"consumer_care\": \"ITC CARES\",\n  \"consumer_care_name\": \"ITC CARES\",\n  \"consumer_care_address\": \"P.O. BOX No. 592, BENGALURU - 560 005.\",\n  \"consumer_care_phone\": \"1800 425 444 444\",\n  \"email\": \"itccares@itc.in\",\n  \"barcode\": \"8901725121112\",\n  \"country_of_origin\": \"MADE IN INDIA\",\n  \"product_category\": \"WHOLE WHEAT ATTA\"\n}",
+   "transcript": "AASHIRVAAD\nWHOLE WHEAT ATTA\n10 kg\nMRP Rs.\nincl. of all taxes\nBatch No.\nPkd.\nBEST BEFORE THREE MONTHS FROM PACKAGING\nManufactured by:\n(10) Geofast Flour Mills Private Limited, Gro House, 1st Floor, Plot No.218, Block No.43, Avanagar, Hyderabad - 500007, Telangana, At: Plot No.1,2,3,5,6 & 31, First Floor, 1st Floor, Plot No.218, Block No.43, Avanagar, Hyderabad - 500007, Telangana, At: Plot No.1,2,3,5,6 & 31, First Floor, 1st Floor, Plot No.218, Block No.43, Avanagar, Hyderabad - 500007, Telangana, At: Plot No.1,2,3,5,6 & 31, First Floor, 1st Floor, Plot No.218, Block No.43, Avanagar, Hyderabad - 500007, Telangana, At: Plot No.1,2,3,5,6 & 31, First Floor, 1st Floor, Plot No.218, Block No.43, Avanagar, Hyderabad - 500007, Telangana, At: Plot No.1,2,3,5,6 & 31, First Floor, 1st Floor, Plot No.218, Block No.43, Avanagar, Hyderabad - 500007, Telangana, At: Plot No.1,2,3,5,6 & 31, First Floor, 1st Floor, Plot No.218, Block No.43, Avanagar, Hyderabad - 500007, Telangana, At: Plot No.1,2,3,5,6 & 31, First Floor, 1st Floor, Plot No.218, Block No.43, Avanagar, Hyderabad - 500007, Telangana, At: Plot No.1,2,3,5,6 & 31, First Floor, 1st Floor, Plot No.218, Block No.43, Avanagar, Hyderabad - 500007, Telangana, At: Plot No.1,2,3,5,6 & 31, First Floor, 1st Floor, Plot No.218, Block No.43, Avanagar, Hyderabad - 500007, Telangana, At: Plot No.1,2,3,5,6 & 31, First Floor, 1st Floor, Plot No.218, Block No.43, Avanagar, Hyderabad - 500007, Telangana, At: Plot No.1,2,3,5,6 & 31, First Floor, 1st Floor, Plot No.218, Block No.43, Avanagar, Hyderabad - 500007, Telangana, At: Plot No.1,2,3,5,6 & 31, First Floor, 1st Floor, Plot No.218, Block No.43, Avanagar, Hyderabad - 500007, Telangana, At: Plot No.1,2,3,5,6 & 31, First Floor, 1st Floor, Plot No.218, Block No.43, Avanagar, Hyderabad - 500007, Telangana, At: Plot No.1,2,3,5,6 & 31, First Floor, 1st Floor, Plot No.218, Block No.43, Avanagar, Hyderabad - 500007, Telangana, At: Plot No.1,2,3,5,6 & 31, First Floor, 1st Floor, Plot No.218, Block No.43, Avanagar, Hyderabad - 500007, Telangana, At: Plot No.1,2,3,5,6 & 31, First Floor, 1st Floor, Plot No.218, Block No.43, Avanagar, Hyderabad - 500007, Telangana, At: Plot No.1,2,3,5,6 & 31, First Floor, 1st Floor, Plot No.218, Block No.43, Avanagar, Hyderabad - 500007, Telangana, At: Plot No.1,2,3,5,6 & 31, First Floor, 1st Floor, Plot No.218, Block No.43, Avanagar, Hyderabad - 500007, Telangana, At: Plot No.1,2,3,5,6 & 31, First Floor, 1st Floor, Plot No.218, Block No.43, Avanagar, Hyderabad - 500007, Telangana, At: Plot No.1,2,3,5,6 & 31, First Floor, 1st Floor, Plot No.218, Block No.43, Avanagar, Hyderabad - 500007, Telangana, At: Plot No.1,2,3,5,6 & 31, First Floor, 1st Floor, Plot No.218, Block No.43, Avanagar, Hyderabad - 500007, Telangana, At: Plot No.1,2,3,5,6 & 31, First Floor, 1st Floor, Plot No.218, Block No.43, Avanagar, Hyderabad - 500007, Telangana, At: Plot No.1,2,3,5,6 & 31, First Floor, 1st Floor, Plot No.218, Block No.43, Avanagar, Hyderabad - 500007, Telangana, At: Plot No.1,2,3,5,6 & 31, First Floor, 1st Floor, Plot No.218, Block No.43, Avanagar, Hyderabad - 500007, Telangana, At: Plot No.1,2,3,5,6 & 31, First Floor, 1st Floor, Plot No.218, Block No.43, Avanagar, Hyderabad - 500007, Telangana, At: Plot No.1,2,3,5,6 & 31, First Floor, 1st Floor, Plot No.218, Block No.43, Avanagar, Hyderabad - 500007, Telangana, At: Plot No.1,2,3,5,6 & 31, First Floor, 1st Floor, Plot No.218, Block No.43, Avanagar, Hyderabad - 500007, Telangana, At: Plot No.1,2,3,5,6 & 31, First Floor, 1st Floor, Plot No.218, Block No.43, Avanagar, Hyderabad - 500007, Telangana, At: Plot No.1,2,3,",
+   "rechecks": {
+    "mrp": "NOT_PRESENT",
+    "net_quantity": "10 kg",
+    "manufacturing_date": "NOT_PRESENT",
+    "expiry_date": "NOT_PRESENT",
+    "best_before": "BEST BEFORE THREE MONTHS FROM PACKAGING",
+    "batch_number": "NOT_PRESENT"
+   }
+  }
+ },
+ {
+  "case_id": "17_jk_garam_masala",
+  "truth": {
+   "net_quantity": "50 g",
+   "mrp": null,
+   "manufacturing_date": null,
+   "batch_number": null,
+   "barcode": "8904104770413"
+  },
+  "verdict": "HUMAN_REVIEW",
+  "fields": {
+   "product_name": {
+    "value": "\u062c\u06a9 \u062c\u0644\u062f \u0645\u0627\u0633\u0627\u0644\u0627",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription"
+    ]
+   },
+   "net_quantity": {
+    "value": "50g",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription"
+    ]
+   },
+   "manufacturer_marketer": {
+    "value": "JK SPICES & FOOD PRODUCTS",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer": {
+    "value": "GANESH LAL JAY KUMAR & SONS",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription"
+    ]
+   },
+   "marketed_by": {
+    "value": "JK SPICES & FOOD PRODUCTS",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_address": {
+    "value": "A-56, Jhansi Krishi Udyog Mandir, Kankhera, Sikar Road, Jaipur - 302013, Rajasthan, India",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription"
+    ]
+   },
+   "marketed_by_address": {
+    "value": "REGD. OFF: 22 AMRATOLLA STREET, KOLKATA - 700 001, W.B., INDIA",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care": {
+    "value": "+91 33 4181 6959",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_name": {
+    "value": "Customer Care",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_phone": {
+    "value": "+91 33 4181 6959",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "email": {
+    "value": "info@jkspices.com",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "barcode": {
+    "value": "8 904104 770413",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription"
+    ]
+   },
+   "country_of_origin": {
+    "value": "INDIA",
+    "status": "ACCEPT",
+    "reasons": []
+   }
+  },
+  "raw": {
+   "pass_a": "{\n  \"product_name\": \"\u062c\u06a9 \u062c\u0644\u062f \u0645\u0627\u0633\u0627\u0644\u0627\",\n  \"mrp\": \"NOT_PRESENT\",\n  \"mrp_inclusive_tax_statement\": \"NOT_PRESENT\",\n  \"unit_sale_price\": \"NOT_PRESENT\",\n  \"net_quantity\": \"50g\",\n  \"manufacturer_marketer\": \"JK SPICES & FOOD PRODUCTS\",\n  \"manufacturer\": \"GANESH LAL JAY KUMAR & SONS\",\n  \"marketed_by\": \"JK SPICES & FOOD PRODUCTS\",\n  \"manufacturer_address\": \"A-56, Jhansi Krishi Udyog Mandir, Kankhera, Sikar Road, Jaipur - 302013, Rajasthan, India\",\n  \"marketed_by_address\": \"REGD. OFF: 22 AMRATOLLA STREET, KOLKATA - 700 001, W.B., INDIA\",\n  \"batch_number\": \"NOT_PRESENT\",\n  \"manufacturing_date\": \"NOT_PRESENT\",\n  \"expiry_date\": \"NOT_PRESENT\",\n  \"best_before\": \"NOT_PRESENT\",\n  \"consumer_care\": \"+91 33 4181 6959\",\n  \"consumer_care_name\": \"Customer Care\",\n  \"consumer_care_address\": \"NOT_PRESENT\",\n  \"consumer_care_phone\": \"+91 33 4181 6959\",\n  \"email\": \"info@jkspices.com\",\n  \"barcode\": \"8 904104 770413\",\n  \"country_of_origin\": \"INDIA\",\n  \"product_category\": \"NOT_PRESENT\"\n}",
+   "transcript": "product name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9\nproduct name: \u062c\u06a9",
+   "rechecks": {
+    "mrp": "NOT_PRESENT",
+    "net_quantity": "50g",
+    "manufacturing_date": "NOT_PRESENT",
+    "expiry_date": "NOT_PRESENT",
+    "best_before": "NOT_PRESENT",
+    "batch_number": "NOT_PRESENT"
+   }
+  }
+ },
+ {
+  "case_id": "18_nourish_tin",
+  "truth": {
+   "net_quantity": "120 g",
+   "mrp": null,
+   "manufacturing_date": null,
+   "expiry_date": null,
+   "batch_number": null,
+   "barcode": "8904378806115"
+  },
+  "verdict": "HUMAN_REVIEW",
+  "fields": {
+   "mrp_inclusive_tax_statement": {
+    "value": "(Incl. of all Taxes)",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "net_quantity": {
+    "value": "120g",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription"
+    ]
+   },
+   "manufacturer_marketer": {
+    "value": "EMMBROS OVERSEAS LIFESTYLE PVT. LTD.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer": {
+    "value": "Ayushveda Informatics India Pvt. Ltd.",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription"
+    ]
+   },
+   "marketed_by": {
+    "value": "EMMBROS OVERSEAS LIFESTYLE PVT. LTD.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_address": {
+    "value": "Plot 296, Ind. Area, Phase 2, Panchkula-134113 (HR) India",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription"
+    ]
+   },
+   "marketed_by_address": {
+    "value": "Plot 296 Industrial Area, Phase-2, Panchkula - 134113, Haryana, India.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care": {
+    "value": "Customer Care Executive",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_name": {
+    "value": "Customer Care Executive",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_address": {
+    "value": "Marketer's address",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_phone": {
+    "value": "1800 891 4015",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "email": {
+    "value": "cs@nourishvitals.com",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "barcode": {
+    "value": "8 904378 806115",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription"
+    ]
+   },
+   "country_of_origin": {
+    "value": "MADE IN INDIA",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "product_category": {
+    "value": "Natural & Health Nutritional",
+    "status": "ACCEPT",
+    "reasons": []
+   }
+  },
+  "raw": {
+   "pass_a": "{\n  \"product_name\": \"NOT_PRESENT\",\n  \"mrp\": \"NOT_PRESENT\",\n  \"mrp_inclusive_tax_statement\": \"(Incl. of all Taxes)\",\n  \"unit_sale_price\": \"NOT_PRESENT\",\n  \"net_quantity\": \"120g\",\n  \"manufacturer_marketer\": \"EMMBROS OVERSEAS LIFESTYLE PVT. LTD.\",\n  \"manufacturer\": \"Ayushveda Informatics India Pvt. Ltd.\",\n  \"marketed_by\": \"EMMBROS OVERSEAS LIFESTYLE PVT. LTD.\",\n  \"manufacturer_address\": \"Plot 296, Ind. Area, Phase 2, Panchkula-134113 (HR) India\",\n  \"marketed_by_address\": \"Plot 296 Industrial Area, Phase-2, Panchkula - 134113, Haryana, India.\",\n  \"batch_number\": \"NOT_PRESENT\",\n  \"manufacturing_date\": \"NOT_PRESENT\",\n  \"expiry_date\": \"NOT_PRESENT\",\n  \"best_before\": \"NOT_PRESENT\",\n  \"consumer_care\": \"Customer Care Executive\",\n  \"consumer_care_name\": \"Customer Care Executive\",\n  \"consumer_care_address\": \"Marketer's address\",\n  \"consumer_care_phone\": \"1800 891 4015\",\n  \"email\": \"cs@nourishvitals.com\",\n  \"barcode\": \"8 904378 806115\",\n  \"country_of_origin\": \"MADE IN INDIA\",\n  \"product_category\": \"Natural & Health Nutritional\"\n}",
+   "transcript": "product name;\nevery price or MRP line;\nnet quantity or weight;\nbatch or lot number;\nevery date line (manufacturing, packed, expiry, use by) in the exact printed format;\nany best-before statement such as 'best before 24 months from the date of manufacture';\nmanufacturer / marketer name and address;\ncustomer care phone, email;\ncountry of origin;\nbarcode digits.",
+   "rechecks": {
+    "mrp": "NOT_PRESENT",
+    "net_quantity": "120g",
+    "manufacturing_date": "NOT_PRESENT",
+    "expiry_date": "NOT_PRESENT",
+    "best_before": "NOT_PRESENT",
+    "batch_number": "NOT_PRESENT"
+   }
+  }
+ },
+ {
+  "case_id": "19_britannia_pack",
+  "truth": {
+   "mrp": "10.00"
+  },
+  "verdict": "HUMAN_REVIEW",
+  "fields": {
+   "product_name": {
+    "value": "BISCUITS",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "mrp": {
+    "value": "\u20b910.00",
+    "status": "REVIEW",
+    "reasons": [
+     "unit price does not match MRP and quantity"
+    ]
+   },
+   "mrp_inclusive_tax_statement": {
+    "value": "INCL. OF ALL TAXES",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "unit_sale_price": {
+    "value": "Rs. 0.14 per g",
+    "status": "REVIEW",
+    "reasons": [
+     "unit price does not match MRP and quantity"
+    ]
+   },
+   "net_quantity": {
+    "value": "64 g + 9.8 g EXTRA = 73.8 g",
+    "status": "REVIEW",
+    "reasons": [
+     "second read disagrees"
+    ]
+   },
+   "manufacturer_marketer": {
+    "value": "BRITANNIA",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer": {
+    "value": "BRITANNIA",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "marketed_by": {
+    "value": "BRITANNIA",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care": {
+    "value": "STORE IN A COOL, HYGIENIC AND DRY PLACE. TRANSFER CONTENTS TO A CLEAN AIRTIGHT CONTAINER ONCE OPENED.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "barcode": {
+    "value": "901063 37",
+    "status": "REVIEW",
+    "reasons": [
+     "barcode check digit is wrong"
+    ]
+   },
+   "product_category": {
+    "value": "BISCUITS",
+    "status": "ACCEPT",
+    "reasons": []
+   }
+  },
+  "raw": {
+   "pass_a": "{\n  \"product_name\": \"BISCUITS\",\n  \"mrp\": \"\u20b910.00\",\n  \"mrp_inclusive_tax_statement\": \"INCL. OF ALL TAXES\",\n  \"unit_sale_price\": \"Rs. 0.14 per g\",\n  \"net_quantity\": \"64 g + 9.8 g EXTRA = 73.8 g\",\n  \"manufacturer_marketer\": \"BRITANNIA\",\n  \"manufacturer\": \"BRITANNIA\",\n  \"marketed_by\": \"BRITANNIA\",\n  \"manufacturer_address\": \"NOT_PRESENT\",\n  \"marketed_by_address\": \"NOT_PRESENT\",\n  \"batch_number\": \"NOT_PRESENT\",\n  \"manufacturing_date\": \"NOT_PRESENT\",\n  \"expiry_date\": \"NOT_PRESENT\",\n  \"best_before\": \"NOT_PRESENT\",\n  \"consumer_care\": \"STORE IN A COOL, HYGIENIC AND DRY PLACE. TRANSFER CONTENTS TO A CLEAN AIRTIGHT CONTAINER ONCE OPENED.\",\n  \"consumer_care_name\": \"NOT_PRESENT\",\n  \"consumer_care_address\": \"NOT_PRESENT\",\n  \"consumer_care_phone\": \"NOT_PRESENT\",\n  \"email\": \"NOT_PRESENT\",\n  \"barcode\": \"901063 37\",\n  \"country_of_origin\": \"NOT_PRESENT\",\n  \"product_category\": \"BISCUITS\"\n}",
+   "transcript": "product name: BISCUITS\nevery price or MRP line: MRP. \u20b910.00 (INCL. OF ALL TAXES) Rs. 0.14 per g\nnet quantity or weight: 64 g + 9.8 g EXTRA = 73.8 g\nbatch or lot number: 24/12/25\nevery date line (manufacturing, packed, expiry, use by) in the exact printed format: 22/06/26\nany best-before statement such as 'best before 24 months from the date of manufacture': [unreadable]\nmanufacturer / marketer name and address: B. BRITANNIA\ncustomer care phone, email: [unreadable]\ncountry of origin: [unreadable]\nbarcode digits: 901063 37",
+   "rechecks": {
+    "mrp": "\u20b910.00",
+    "net_quantity": "73.8 g",
+    "manufacturing_date": "NOT_PRESENT",
+    "expiry_date": "NOT_PRESENT",
+    "best_before": "NOT_PRESENT",
+    "batch_number": "NOT_PRESENT"
+   }
+  }
+ },
+ {
+  "case_id": "20_parle_happy",
+  "truth": {
+   "expiry_date": "16/6/26"
+  },
+  "verdict": "HUMAN_REVIEW",
+  "fields": {
+   "product_name": {
+    "value": "Happy Happy",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "mrp": {
+    "value": "\u20b9 10.00",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "mrp_inclusive_tax_statement": {
+    "value": "INCL OF ALL TAXES",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "unit_sale_price": {
+    "value": "\u20b9 0.19 / g",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "net_quantity": {
+    "value": "54 g + 9 g * EXTRA = 63 g",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_marketer": {
+    "value": "PARLE",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer": {
+    "value": "PARLE BISCUITS PVT LTD",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription"
+    ]
+   },
+   "marketed_by": {
+    "value": "PARLE BISCUITS PVT LTD",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_address": {
+    "value": "I.I.E. PANTNAGAR, RUDRAPUR, UK - 263153",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription"
+    ]
+   },
+   "marketed_by_address": {
+    "value": "I.I.E. PANTNAGAR, RUDRAPUR, UK - 263153",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "batch_number": {
+    "value": "16/6/26",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturing_date": {
+    "value": "18/6/25",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription",
+     "second read disagrees"
+    ]
+   },
+   "expiry_date": {
+    "value": "11.23",
+    "status": "REVIEW",
+    "reasons": [
+     "date could not be parsed",
+     "second read disagrees"
+    ]
+   },
+   "best_before": {
+    "value": "4",
+    "status": "REVIEW",
+    "reasons": [
+     "date could not be parsed",
+     "second read disagrees"
+    ]
+   },
+   "consumer_care": {
+    "value": "PARLE PRODUCTIONS PVT LTD",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_name": {
+    "value": "PARLE PRODUCTIONS PVT LTD",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_address": {
+    "value": "FIRST TWO CHARACTERS INDICATES THE ADDRESS OF THE MANUFACTURING UNIT & THE CONSUMER CARE UNIT",
+    "status": "ACCEPT",
+    "reasons": []
+   }
+  },
+  "raw": {
+   "pass_a": "{\n  \"product_name\": \"Happy Happy\",\n  \"mrp\": \"\u20b9 10.00\",\n  \"mrp_inclusive_tax_statement\": \"INCL OF ALL TAXES\",\n  \"unit_sale_price\": \"\u20b9 0.19 / g\",\n  \"net_quantity\": \"54 g + 9 g * EXTRA = 63 g\",\n  \"manufacturer_marketer\": \"PARLE\",\n  \"manufacturer\": \"PARLE BISCUITS PVT LTD\",\n  \"marketed_by\": \"PARLE BISCUITS PVT LTD\",\n  \"manufacturer_address\": \"I.I.E. PANTNAGAR, RUDRAPUR, UK - 263153\",\n  \"marketed_by_address\": \"I.I.E. PANTNAGAR, RUDRAPUR, UK - 263153\",\n  \"batch_number\": \"16/6/26\",\n  \"manufacturing_date\": \"18/6/25\",\n  \"expiry_date\": \"11.23\",\n  \"best_before\": \"4\",\n  \"consumer_care\": \"PARLE PRODUCTIONS PVT LTD\",\n  \"consumer_care_name\": \"PARLE PRODUCTIONS PVT LTD\",\n  \"consumer_care_address\": \"FIRST TWO CHARACTERS INDICATES THE ADDRESS OF THE MANUFACTURING UNIT & THE CONSUMER CARE UNIT\",\n  \"consumer_care_phone\": \"NOT_PRESENT\",\n  \"email\": \"NOT_PRESENT\",\n  \"barcode\": \"NOT_PRESENT\",\n  \"country_of_origin\": \"NOT_PRESENT\",\n  \"product_category\": \"NOT_PRESENT\"\n}",
+   "transcript": "product name: Happy Happy\nevery price or MRP line: MRP \u20b9 10.00 (\u20b90.19 / g)\nnet quantity or weight: 54 g + 9 g*EXTRA= 63 g\nbatch or lot number: 16/6/26\nevery date line (manufacturing, packed, expiry, use by) in the exact printed format: 18/6/25\nbest-before statement such as 'best before 24 months from the date of manufacture': [unreadable]\nmanufacturer / marketer name and address: PARLE PRODUCTIONS PVT LTD, FOR SALE IN INDIA, FIRST TWO CHARACTER INDICATES THE ADDRESS, MANUFACTURING UNIT & THE\ncustomer care phone, email: [unreadable]\ncountry of origin: [unreadable]\nbarcode digits: [unreadable]",
+   "rechecks": {
+    "mrp": "\u20b910.00",
+    "net_quantity": "54 g + 9 g*EXTRA= 63 g",
+    "manufacturing_date": "16/6/26",
+    "expiry_date": "11.23",
+    "best_before": "11.23",
+    "batch_number": "16/6/26"
+   }
+  }
+ },
+ {
+  "case_id": "21_kwality_methi",
+  "truth": {
+   "net_quantity": "10 g",
+   "mrp": "10.00",
+   "manufacturing_date": "16/07/2026",
+   "expiry_date": "15/03/2027",
+   "barcode": "8906014909082"
+  },
+  "verdict": "HUMAN_REVIEW",
+  "fields": {
+   "product_name": {
+    "value": "KASURI METHI",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "mrp": {
+    "value": "\u20b910.00",
+    "status": "REVIEW",
+    "reasons": [
+     "second read disagrees"
+    ]
+   },
+   "mrp_inclusive_tax_statement": {
+    "value": "\u20b910.00 (\u20b9 1.00/9)",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "unit_sale_price": {
+    "value": "\u20b9 1.00/9",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "net_quantity": {
+    "value": "10 g",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_marketer": {
+    "value": "PAGARIYA FOOD PRODUCTS (P) LTD.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer": {
+    "value": "PAGARIYA FOOD PRODUCTS (P) LTD.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "marketed_by": {
+    "value": "PAGARIYA FOOD PRODUCTS (P) LTD.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_address": {
+    "value": "Plot No.302 A, Phase - 2, KIADB Industry Area, Harohalli, Taluk Kanakapura, Distt Ramanagara - 562112. Karnataka.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "marketed_by_address": {
+    "value": "Plot No.302 A, Phase - 2, KIADB Industry Area, Harohalli, Taluk Kanakapura, Distt Ramanagara - 562112. Karnataka.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "batch_number": {
+    "value": "01",
+    "status": "REVIEW",
+    "reasons": [
+     "batch code too short",
+     "second read disagrees"
+    ]
+   },
+   "manufacturing_date": {
+    "value": "16/07/2026",
+    "status": "REVIEW",
+    "reasons": [
+     "second read disagrees"
+    ]
+   },
+   "expiry_date": {
+    "value": "15/03/2027",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription",
+     "second read disagrees"
+    ]
+   },
+   "best_before": {
+    "value": "15/03/2027",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription",
+     "second read disagrees"
+    ]
+   },
+   "consumer_care": {
+    "value": "customer care",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_name": {
+    "value": "customer care",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_address": {
+    "value": "customer care address mentioned above",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_phone": {
+    "value": "+917406678000",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "email": {
+    "value": "customercare@kwalitiespices.com",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "barcode": {
+    "value": "8 906014 909082",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription"
+    ]
+   },
+   "country_of_origin": {
+    "value": "INDIA",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "product_category": {
+    "value": "Culinary essential",
+    "status": "ACCEPT",
+    "reasons": []
+   }
+  },
+  "raw": {
+   "pass_a": "{\n  \"product_name\": \"KASURI METHI\",\n  \"mrp\": \"\u20b910.00\",\n  \"mrp_inclusive_tax_statement\": \"\u20b910.00 (\u20b9 1.00/9)\",\n  \"unit_sale_price\": \"\u20b9 1.00/9\",\n  \"net_quantity\": \"10 g\",\n  \"manufacturer_marketer\": \"PAGARIYA FOOD PRODUCTS (P) LTD.\",\n  \"manufacturer\": \"PAGARIYA FOOD PRODUCTS (P) LTD.\",\n  \"marketed_by\": \"PAGARIYA FOOD PRODUCTS (P) LTD.\",\n  \"manufacturer_address\": \"Plot No.302 A, Phase - 2, KIADB Industry Area, Harohalli, Taluk Kanakapura, Distt Ramanagara - 562112. Karnataka.\",\n  \"marketed_by_address\": \"Plot No.302 A, Phase - 2, KIADB Industry Area, Harohalli, Taluk Kanakapura, Distt Ramanagara - 562112. Karnataka.\",\n  \"batch_number\": \"01\",\n  \"manufacturing_date\": \"16/07/2026\",\n  \"expiry_date\": \"15/03/2027\",\n  \"best_before\": \"15/03/2027\",\n  \"consumer_care\": \"customer care\",\n  \"consumer_care_name\": \"customer care\",\n  \"consumer_care_address\": \"customer care address mentioned above\",\n  \"consumer_care_phone\": \"+917406678000\",\n  \"email\": \"customercare@kwalitiespices.com\",\n  \"barcode\": \"8 906014 909082\",\n  \"country_of_origin\": \"INDIA\",\n  \"product_category\": \"Culinary essential\"\n}",
+   "transcript": "KASURI METHI\n\u20b910.00 (\u20b9 1.00/9)\n10 g\n01\n16/07/2026\n15/03/2021\nPAGARIYA FOOD PRODUCTS (P) LTD.\nPlot No.302 A, Phase - 2, KIADB Industry Area, Harohalli, Taluk Kanakapura, Distt Ramanagara - 562112. Karnataka.\ncustomercare@kwalitiespices.com\n+917406678000\nPRODUCT OF INDIA\n906014 909082",
+   "rechecks": {
+    "mrp": "NOT_PRESENT",
+    "net_quantity": "10 g",
+    "manufacturing_date": "15/03/2021",
+    "expiry_date": "15/03/2021",
+    "best_before": "NOT_PRESENT",
+    "batch_number": "NOT_PRESENT"
+   }
+  }
+ },
+ {
+  "case_id": "22_wishcare_serum",
+  "truth": {
+   "mrp": "885.00",
+   "net_quantity": "30 ml",
+   "manufacturing_date": "09/2026",
+   "expiry_date": "09/2028",
+   "barcode": "8906127100734"
+  },
+  "verdict": "HUMAN_REVIEW",
+  "fields": {
+   "product_name": {
+    "value": "WishCare",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "mrp": {
+    "value": "\u20b9 885.00",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "mrp_inclusive_tax_statement": {
+    "value": "(Incl. of all Taxes)",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "unit_sale_price": {
+    "value": "\u20b9 29.50/ML",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "net_quantity": {
+    "value": "30ml",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_marketer": {
+    "value": "Manufactured By: HENPL, Marketed By: Rakesh Lifestyle Pvt. Ltd.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer": {
+    "value": "HENPL",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "marketed_by": {
+    "value": "Rakesh Lifestyle Pvt. Ltd.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_address": {
+    "value": "NH-27, Kuvachha, 360023",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "marketed_by_address": {
+    "value": "Gorey, Geness, Unit No. 1609, EP & GP Block, Sector - V, Salt Lake, Bidhannagar, WB - 700091",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "batch_number": {
+    "value": "WCHGS 451",
+    "status": "REVIEW",
+    "reasons": [
+     "second read disagrees"
+    ]
+   },
+   "manufacturing_date": {
+    "value": "09/2026",
+    "status": "REVIEW",
+    "reasons": [
+     "second read disagrees"
+    ]
+   },
+   "expiry_date": {
+    "value": "09/2028",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription",
+     "second read disagrees"
+    ]
+   },
+   "best_before": {
+    "value": "09/2028",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription",
+     "second read disagrees"
+    ]
+   },
+   "consumer_care": {
+    "value": "Customer Care Executive",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_name": {
+    "value": "Gorey Geness",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_address": {
+    "value": "Unit No. 1609, EP & GP Block, Sector - V, Salt Lake, Bidhannagar, WB - 700091",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_phone": {
+    "value": "+91-800663030",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "email": {
+    "value": "hello@mywishcare.com",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "barcode": {
+    "value": "B906127100754",
+    "status": "REVIEW",
+    "reasons": [
+     "barcode contains non-digit characters"
+    ]
+   },
+   "country_of_origin": {
+    "value": "India",
+    "status": "ACCEPT",
+    "reasons": []
+   }
+  },
+  "raw": {
+   "pass_a": "{\n  \"product_name\": \"WishCare\",\n  \"mrp\": \"\u20b9 885.00\",\n  \"mrp_inclusive_tax_statement\": \"(Incl. of all Taxes)\",\n  \"unit_sale_price\": \"\u20b9 29.50/ML\",\n  \"net_quantity\": \"30ml\",\n  \"manufacturer_marketer\": \"Manufactured By: HENPL, Marketed By: Rakesh Lifestyle Pvt. Ltd.\",\n  \"manufacturer\": \"HENPL\",\n  \"marketed_by\": \"Rakesh Lifestyle Pvt. Ltd.\",\n  \"manufacturer_address\": \"NH-27, Kuvachha, 360023\",\n  \"marketed_by_address\": \"Gorey, Geness, Unit No. 1609, EP & GP Block, Sector - V, Salt Lake, Bidhannagar, WB - 700091\",\n  \"batch_number\": \"WCHGS 451\",\n  \"manufacturing_date\": \"09/2026\",\n  \"expiry_date\": \"09/2028\",\n  \"best_before\": \"09/2028\",\n  \"consumer_care\": \"Customer Care Executive\",\n  \"consumer_care_name\": \"Gorey Geness\",\n  \"consumer_care_address\": \"Unit No. 1609, EP & GP Block, Sector - V, Salt Lake, Bidhannagar, WB - 700091\",\n  \"consumer_care_phone\": \"+91-800663030\",\n  \"email\": \"hello@mywishcare.com\",\n  \"barcode\": \"B906127100754\",\n  \"country_of_origin\": \"India\",\n  \"product_category\": \"NOT_PRESENT\"\n}",
+   "transcript": "WishCare\n885.00\n29.50/ML\n30ml\nWCHGS 451\n09/2026\n09/2023\nManufactured By: HENPL\nNH-27, Kuvachha, 360023, Mfg. Lic. No. - GD/1364\nMarketed By: Rakesh Lifestyle Pvt. Ltd.\nGorey, Geness, Unit No. 1609, EP & GP Block, Sector - V, Salt Lake, Bidhannagar, WB - 700091\n+91-830663030, hello@mywishcare.com\nMade in India\n8906127100754",
+   "rechecks": {
+    "mrp": "885.00",
+    "net_quantity": "30ml",
+    "manufacturing_date": "NOT_PRESENT",
+    "expiry_date": "09/2026",
+    "best_before": "09/2026",
+    "batch_number": "NOT_PRESENT"
+   }
+  }
+ },
+ {
+  "case_id": "23_pilgrim_oil",
+  "truth": {
+   "net_quantity": "100 ml",
+   "batch_number": "B77A7908",
+   "manufacturing_date": "06/2026",
+   "expiry_date": "06/2028",
+   "mrp": "395.00"
+  },
+  "verdict": "HUMAN_REVIEW",
+  "fields": {
+   "product_name": {
+    "value": "Hair Oil",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "mrp": {
+    "value": "\u20b9",
+    "status": "REVIEW",
+    "reasons": [
+     "price is not a valid number",
+     "second read disagrees"
+    ]
+   },
+   "mrp_inclusive_tax_statement": {
+    "value": "(Incl. of all taxes)",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "unit_sale_price": {
+    "value": "\u20b9",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "net_quantity": {
+    "value": "100 ml",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_marketer": {
+    "value": "Heavenly Secrets Pvt. Ltd.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer": {
+    "value": "Naturis Cosmetics Pvt. Ltd.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "marketed_by": {
+    "value": "Heavenly Secrets Pvt. Ltd.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_address": {
+    "value": "1-EPiP, SIDCO, Industrial Complex, Bari Brahmana, Samba, J&K, India - 181133",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "marketed_by_address": {
+    "value": "74 Technopark, MIDC, Andheri (E), Mumbai, India - 400093",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "batch_number": {
+    "value": "B77A7908",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturing_date": {
+    "value": "06/2026",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "expiry_date": {
+    "value": "06/2028",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "best_before": {
+    "value": "06/2028",
+    "status": "REVIEW",
+    "reasons": [
+     "second read disagrees"
+    ]
+   },
+   "consumer_care": {
+    "value": "Customer Care Executive at Marketer's Address",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_name": {
+    "value": "Customer Care Executive at Marketer's Address",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_address": {
+    "value": "Marketer's Address",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_phone": {
+    "value": "+91 74000 97974",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "email": {
+    "value": "hello@discoverpilgrim.com",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "barcode": {
+    "value": "B77A7908",
+    "status": "REVIEW",
+    "reasons": [
+     "barcode contains non-digit characters"
+    ]
+   },
+   "country_of_origin": {
+    "value": "India",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "product_category": {
+    "value": "Hair Oil",
+    "status": "ACCEPT",
+    "reasons": []
+   }
+  },
+  "raw": {
+   "pass_a": "{\n  \"product_name\": \"Hair Oil\",\n  \"mrp\": \"\u20b9\",\n  \"mrp_inclusive_tax_statement\": \"(Incl. of all taxes)\",\n  \"unit_sale_price\": \"\u20b9\",\n  \"net_quantity\": \"100 ml\",\n  \"manufacturer_marketer\": \"Heavenly Secrets Pvt. Ltd.\",\n  \"manufacturer\": \"Naturis Cosmetics Pvt. Ltd.\",\n  \"marketed_by\": \"Heavenly Secrets Pvt. Ltd.\",\n  \"manufacturer_address\": \"1-EPiP, SIDCO, Industrial Complex, Bari Brahmana, Samba, J&K, India - 181133\",\n  \"marketed_by_address\": \"74 Technopark, MIDC, Andheri (E), Mumbai, India - 400093\",\n  \"batch_number\": \"B77A7908\",\n  \"manufacturing_date\": \"06/2026\",\n  \"expiry_date\": \"06/2028\",\n  \"best_before\": \"06/2028\",\n  \"consumer_care\": \"Customer Care Executive at Marketer's Address\",\n  \"consumer_care_name\": \"Customer Care Executive at Marketer's Address\",\n  \"consumer_care_address\": \"Marketer's Address\",\n  \"consumer_care_phone\": \"+91 74000 97974\",\n  \"email\": \"hello@discoverpilgrim.com\",\n  \"barcode\": \"B77A7908\",\n  \"country_of_origin\": \"India\",\n  \"product_category\": \"Hair Oil\"\n}",
+   "transcript": "Hair Oil\nRs.395.00\nRs. 4.95/ml\n100 ml\nB77A7908\n06/2026\n06/2028\nUse before, MRP: \u20b9 (Incl. of all taxes).\nFor Queries/Complaint, Contact:\nCustomer Care Executive at\nMarketer's Address\nCall/\u260e: +91 74000 97974\nEmail: hello@discoverpilgrim.com\nMade in India\nNaturis Cosmetics Pvt. Ltd., 1-EPiP, SIDCO, Industrial Complex, Bari Brahmana, Samba, J&K, India - 181133\n+91 74000 97974\nhello@discoverpilgrim.com\nMade in India\nB77A7908\n06/2026\n06/2028",
+   "rechecks": {
+    "mrp": "NOT_PRESENT",
+    "net_quantity": "100 ml",
+    "manufacturing_date": "06/2026",
+    "expiry_date": "06/2028",
+    "best_before": "NOT_PRESENT",
+    "batch_number": "B77A7908"
+   }
+  }
+ },
+ {
+  "case_id": "24_minimalist_serum",
+  "truth": {
+   "mrp": "249.00",
+   "net_quantity": "10 ml",
+   "batch_number": "61610",
+   "manufacturing_date": "03/26",
+   "barcode": "8906128101099"
+  },
+  "verdict": "HUMAN_REVIEW",
+  "fields": {
+   "mrp": {
+    "value": "\u20b9249.00",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "unit_sale_price": {
+    "value": "\u20b924.90",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "net_quantity": {
+    "value": "6M",
+    "status": "REVIEW",
+    "reasons": [
+     "quantity has no valid number and unit",
+     "second read disagrees"
+    ]
+   },
+   "manufacturer_marketer": {
+    "value": "Manufactured & Marketed By",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer": {
+    "value": "Uprising Science Pvt Ltd.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_address": {
+    "value": "F-2109, RICO Ind. Area, Ramchandrapura, Jaipur - 303905, Rajasthan, India",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "marketed_by_address": {
+    "value": "Same as Manufacturing Address",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "batch_number": {
+    "value": "61610",
+    "status": "REVIEW",
+    "reasons": [
+     "second read disagrees"
+    ]
+   },
+   "manufacturing_date": {
+    "value": "03/26",
+    "status": "REVIEW",
+    "reasons": [
+     "date could not be parsed",
+     "second read disagrees"
+    ]
+   },
+   "best_before": {
+    "value": "24 months from the date of manufacturing",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care": {
+    "value": "For Consumer Complaints / Queries",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_address": {
+    "value": "Same as Manufacturing Address",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_phone": {
+    "value": "+91 97723 46555",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "email": {
+    "value": "help@bemiminaist.co",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "barcode": {
+    "value": "8906128101099",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "country_of_origin": {
+    "value": "India",
+    "status": "ACCEPT",
+    "reasons": []
+   }
+  },
+  "raw": {
+   "pass_a": "{\n  \"product_name\": \"NOT_PRESENT\",\n  \"mrp\": \"\u20b9249.00\",\n  \"mrp_inclusive_tax_statement\": \"NOT_PRESENT\",\n  \"unit_sale_price\": \"\u20b924.90\",\n  \"net_quantity\": \"6M\",\n  \"manufacturer_marketer\": \"Manufactured & Marketed By\",\n  \"manufacturer\": \"Uprising Science Pvt Ltd.\",\n  \"marketed_by\": \"NOT_PRESENT\",\n  \"manufacturer_address\": \"F-2109, RICO Ind. Area, Ramchandrapura, Jaipur - 303905, Rajasthan, India\",\n  \"marketed_by_address\": \"Same as Manufacturing Address\",\n  \"batch_number\": \"61610\",\n  \"manufacturing_date\": \"03/26\",\n  \"expiry_date\": \"NOT_PRESENT\",\n  \"best_before\": \"24 months from the date of manufacturing\",\n  \"consumer_care\": \"For Consumer Complaints / Queries\",\n  \"consumer_care_name\": \"NOT_PRESENT\",\n  \"consumer_care_address\": \"Same as Manufacturing Address\",\n  \"consumer_care_phone\": \"+91 97723 46555\",\n  \"email\": \"help@bemiminaist.co\",\n  \"barcode\": \"8906128101099\",\n  \"country_of_origin\": \"India\",\n  \"product_category\": \"NOT_PRESENT\"\n}",
+   "transcript": "product name: [unreadable]\nevery price or MRP line: \u20b9249.00\n\u20b924.90\nnet quantity or weight: 10 ml / 0.34 fl. oz.\nbatch or lot number: 61610\nevery date line (manufacturing, packed, expiry, use by) in the exact printed format: 03/26\nany best-before statement such as 'best before 24 months from the date of manufacture': Best before 24 months from the date of manufacture\nmanufacturer / marketer name and address: Uprising Science Pvt Ltd, F-2109, RICO Ind. Area, Ramchandrapura, Jaipur - 303905, Rajasthan, India\ncustomer care phone, email: Mobile : +91 97723 46555\nEmail ID : help@bemiminaist.co\ncountry of origin: India\nbarcode digits: 8906128101099",
+   "rechecks": {
+    "mrp": "\u20b9249.00",
+    "net_quantity": "10 ml / 0.34 fl. oz.",
+    "manufacturing_date": "03/26",
+    "expiry_date": "NOT_PRESENT",
+    "best_before": "Best before 24 months from the date of manufacturing",
+    "batch_number": "NOT_PRESENT"
+   }
+  }
+ },
+ {
+  "case_id": "25_pankaj_cookies",
+  "truth": {
+   "barcode": "8904097100457"
+  },
+  "verdict": "HUMAN_REVIEW",
+  "fields": {
+   "product_name": {
+    "value": "COOKIES",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "mrp": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "mrp_inclusive_tax_statement": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "unit_sale_price": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "net_quantity": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "manufacturer": {
+    "value": "NITISH FOODS PVT. LTD.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_address": {
+    "value": "Khasra No. 84/1/2, Vihar Road, Bhubaneswar, Odisha - 751001, INDIA",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "batch_number": {
+    "value": "N72",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturing_date": {
+    "value": "09/03/2024",
+    "status": "REVIEW",
+    "reasons": [
+     "second read disagrees"
+    ]
+   },
+   "expiry_date": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "best_before": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "consumer_care_phone": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "email": {
+    "value": "feedback@nitishfoods.com",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "barcode": {
+    "value": "81904097100457",
+    "status": "REVIEW",
+    "reasons": [
+     "barcode has the wrong length"
+    ]
+   },
+   "country_of_origin": {
+    "value": "INDIA",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "product_category": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   }
+  },
+  "raw": {
+   "pass_a": "{\n  \"product_name\": \"COOKIES\",\n  \"mrp\": \"ABSTAIN_UNREADABLE\",\n  \"mrp_inclusive_tax_statement\": \"ABSTAIN_UNREADABLE\",\n  \"unit_sale_price\": \"ABSTAIN_UNREADABLE\",\n  \"net_quantity\": \"ABSTAIN_UNREADABLE\",\n  \"manufacturer_marketer\": \"NOT_PRESENT\",\n  \"manufacturer\": \"NITISH FOODS PVT. LTD.\",\n  \"marketed_by\": \"NOT_PRESENT\",\n  \"manufacturer_address\": \"Khasra No. 84/1/2, Vihar Road, Bhubaneswar, Odisha - 751001, INDIA\",\n  \"marketed_by_address\": \"NOT_PRESENT\",\n  \"batch_number\": \"N72\",\n  \"manufacturing_date\": \"09/03/2024\",\n  \"expiry_date\": \"ABSTAIN_UNREADABLE\",\n  \"best_before\": \"ABSTAIN_UNREADABLE\",\n  \"consumer_care\": \"NOT_PRESENT\",\n  \"consumer_care_name\": \"NOT_PRESENT\",\n  \"consumer_care_address\": \"NOT_PRESENT\",\n  \"consumer_care_phone\": \"ABSTAIN_UNREADABLE\",\n  \"email\": \"feedback@nitishfoods.com\",\n  \"barcode\": \"81904097100457\",\n  \"country_of_origin\": \"INDIA\",\n  \"product_category\": \"ABSTAIN_UNREADABLE\"\n}",
+   "transcript": "product name: COOKIES\nevery price or MRP line:\nnet quantity or weight:\nbatch or lot number: N72\nevery date line (manufacturing, packed, expiry, use by) in the exact printed format: 09/3/2024\nany best-before statement such as 'best before 24 months from the date of manufacture':\nmanufacturer / marketer name and address: NITISH FOODS PVT. LTD. Khasra No. 84/1/2, Vihar Road, Bhubaneswar, Odisha - 751001, India\ncustomer care phone, email: Phone No. +91 9990000000 Email: feedback@nitishfoods.com\ncountry of origin: PRODUCT OF INDIA\nbarcode digits: 81904097100457",
+   "rechecks": {
+    "mrp": "NOT_PRESENT",
+    "net_quantity": "NOT_PRESENT",
+    "manufacturing_date": "NOT_PRESENT",
+    "expiry_date": "09/30/2024",
+    "best_before": "NOT_PRESENT",
+    "batch_number": "N72"
+   }
+  }
+ },
+ {
+  "case_id": "10_sunfeast_marie_lowlight",
+  "truth": {
+   "mrp": "20.00",
+   "net_quantity": "75 g",
+   "batch_number": "B0724",
+   "manufacturing_date": "15/07/24",
+   "expiry_date": "14/01/25"
+  },
+  "verdict": "HUMAN_REVIEW",
+  "fields": {
+   "product_name": {
+    "value": "Marie Light",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "mrp": {
+    "value": "\u20b9 20.00",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "mrp_inclusive_tax_statement": {
+    "value": "(Incl. of all taxes)",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "unit_sale_price": {
+    "value": "\u20b9 0.27 per g",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "net_quantity": {
+    "value": "75 g",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_marketer": {
+    "value": "ITC Limited",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer": {
+    "value": "ITC Limited, Foods Division",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "marketed_by": {
+    "value": "ITC Limited",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_address": {
+    "value": "Plot No. D-1, MIDC, Ranjagaon, Tal. Shirur, Dist. Pune \u2013 412220, Maharashtra, India.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "marketed_by_address": {
+    "value": "37, J. L. Nehru Road, Kolkata \u2013 700071, West Bengal, India.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "batch_number": {
+    "value": "B0724",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturing_date": {
+    "value": "15/07/24",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription"
+    ]
+   },
+   "expiry_date": {
+    "value": "14/01/25",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription"
+    ]
+   },
+   "best_before": {
+    "value": "14/01/25",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription"
+    ]
+   },
+   "consumer_care": {
+    "value": "ITC CARES",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_name": {
+    "value": "ITC CARES",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_address": {
+    "value": "P.O. BOX NO. 592, BENGALURU \u2013 560005.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_phone": {
+    "value": "1800 425 444 444 (TOLL FREE)",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "email": {
+    "value": "itccares@itc.in",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "barcode": {
+    "value": "8 901725 143219",
+    "status": "REVIEW",
+    "reasons": [
+     "barcode check digit is wrong"
+    ]
+   },
+   "country_of_origin": {
+    "value": "India",
+    "status": "ACCEPT",
+    "reasons": []
+   }
+  },
+  "raw": {
+   "pass_a": "{\n  \"product_name\": \"Marie Light\",\n  \"mrp\": \"\u20b9 20.00\",\n  \"mrp_inclusive_tax_statement\": \"(Incl. of all taxes)\",\n  \"unit_sale_price\": \"\u20b9 0.27 per g\",\n  \"net_quantity\": \"75 g\",\n  \"manufacturer_marketer\": \"ITC Limited\",\n  \"manufacturer\": \"ITC Limited, Foods Division\",\n  \"marketed_by\": \"ITC Limited\",\n  \"manufacturer_address\": \"Plot No. D-1, MIDC, Ranjagaon, Tal. Shirur, Dist. Pune \u2013 412220, Maharashtra, India.\",\n  \"marketed_by_address\": \"37, J. L. Nehru Road, Kolkata \u2013 700071, West Bengal, India.\",\n  \"batch_number\": \"B0724\",\n  \"manufacturing_date\": \"15/07/24\",\n  \"expiry_date\": \"14/01/25\",\n  \"best_before\": \"14/01/25\",\n  \"consumer_care\": \"ITC CARES\",\n  \"consumer_care_name\": \"ITC CARES\",\n  \"consumer_care_address\": \"P.O. BOX NO. 592, BENGALURU \u2013 560005.\",\n  \"consumer_care_phone\": \"1800 425 444 444 (TOLL FREE)\",\n  \"email\": \"itccares@itc.in\",\n  \"barcode\": \"8 901725 143219\",\n  \"country_of_origin\": \"India\",\n  \"product_category\": \"NOT_PRESENT\"\n}",
+   "transcript": "product name: Marie Light\nevery price or MRP line: MRP \u20b9 20.00 (Incl. of all taxes) (\u20b9 0.27 per g)\nnet quantity or weight: 75 g\nbatch or lot number: B0724\nevery date line (manufacturing, packed, expiry, use by) in the exact printed format: PKD. : 15/07/24 USE BY : 14/01/25\nany best-before statement such as 'best before 24 months from the date of manufacture': [unreadable]\nmanufacturer / marketer name and address: MANUFACTURED BY: ITC Limited, Foods Division, Plot No. D-1, MIDC, Ranjagaon, Tal. Shirur, Dist. Pune \u2013 412220, Maharashtra, India. MARKETED BY: ITC Limited, 37, J. L. Nehru Road, Kolkata \u2013 700071, West Bengal, India.\ncustomer care phone, email: 1800 425 444 444 (TOLL FREE) itccares@itc.in\ncountry of origin: India\nbarcode digits: 8 901725 143219",
+   "rechecks": {
+    "mrp": "\u20b9 20.00",
+    "net_quantity": "75 g",
+    "manufacturing_date": "15/07/24",
+    "expiry_date": "14/01/25",
+    "best_before": "14/01/25",
+    "batch_number": "B0724"
+   }
+  }
+ },
+ {
+  "case_id": "08_goodday_choco_glare",
+  "truth": {
+   "mrp": "45.00",
+   "net_quantity": "150 g",
+   "manufacturing_date": "10 NOV 2026",
+   "expiry_date": "09 MAY 2027",
+   "batch_number": "A27316 10:45"
+  },
+  "verdict": "HUMAN_REVIEW",
+  "fields": {
+   "product_name": {
+    "value": "Good Day CHOCOCHIP COOKIES",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "mrp": {
+    "value": "\u20b9 45.00",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "mrp_inclusive_tax_statement": {
+    "value": "(Incl. of all taxes)",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "unit_sale_price": {
+    "value": "USP \u20b9 0.30 per g",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "net_quantity": {
+    "value": "150 g",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_marketer": {
+    "value": "Manufactured & Marketed by:",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer": {
+    "value": "Britannia Industries Ltd.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "marketed_by": {
+    "value": "Britannia Industries Ltd.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_address": {
+    "value": "5/1A, Hungerford Street, Kolkata \u2013 700017, India.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "marketed_by_address": {
+    "value": "5/1A, Hungerford Street, Kolkata \u2013 700017, India.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "batch_number": {
+    "value": "A27316 10:45",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturing_date": {
+    "value": "10 NOV 2026",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "expiry_date": {
+    "value": "09 MAY 2027",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "best_before": {
+    "value": "09 MAY 2027",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care": {
+    "value": "For Consumer Complaints / Feedback:",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_name": {
+    "value": "Britannia Consumer Care Cell",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_address": {
+    "value": "Same as Manufacturer's Address.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_phone": {
+    "value": "1800 425 4449",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "email": {
+    "value": "feedback@britannia.com",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "barcode": {
+    "value": "8 901063 336542",
+    "status": "REVIEW",
+    "reasons": [
+     "barcode check digit is wrong"
+    ]
+   },
+   "country_of_origin": {
+    "value": "India",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "product_category": {
+    "value": "BISCUITS",
+    "status": "ACCEPT",
+    "reasons": []
+   }
+  },
+  "raw": {
+   "pass_a": "{\n  \"product_name\": \"Good Day CHOCOCHIP COOKIES\",\n  \"mrp\": \"\u20b9 45.00\",\n  \"mrp_inclusive_tax_statement\": \"(Incl. of all taxes)\",\n  \"unit_sale_price\": \"USP \u20b9 0.30 per g\",\n  \"net_quantity\": \"150 g\",\n  \"manufacturer_marketer\": \"Manufactured & Marketed by:\",\n  \"manufacturer\": \"Britannia Industries Ltd.\",\n  \"marketed_by\": \"Britannia Industries Ltd.\",\n  \"manufacturer_address\": \"5/1A, Hungerford Street, Kolkata \u2013 700017, India.\",\n  \"marketed_by_address\": \"5/1A, Hungerford Street, Kolkata \u2013 700017, India.\",\n  \"batch_number\": \"A27316 10:45\",\n  \"manufacturing_date\": \"10 NOV 2026\",\n  \"expiry_date\": \"09 MAY 2027\",\n  \"best_before\": \"09 MAY 2027\",\n  \"consumer_care\": \"For Consumer Complaints / Feedback:\",\n  \"consumer_care_name\": \"Britannia Consumer Care Cell\",\n  \"consumer_care_address\": \"Same as Manufacturer's Address.\",\n  \"consumer_care_phone\": \"1800 425 4449\",\n  \"email\": \"feedback@britannia.com\",\n  \"barcode\": \"8 901063 336542\",\n  \"country_of_origin\": \"India\",\n  \"product_category\": \"BISCUITS\"\n}",
+   "transcript": "product name: Good Day CHOCOCHIP COOKIES\nevery price or MRP line: MRP \u20b9 45.00 (Incl. of all taxes)\nnet quantity or weight: 150 g\nbatch or lot number: A27316 10:45\nevery date line (manufacturing, packed, expiry, use by) in the exact printed format: MFD: 10 NOV 2026\nUSE BY: 09 MAY 2027\nmanufacturer / marketer name and address: Britannia Industries Ltd. 5/1A, Hungerford Street, Kolkata \u2013 700017, India.\ncustomer care phone, email: 1800 425 4449\ncountry of origin: India\nbarcode digits: 8 901063 336542",
+   "rechecks": {
+    "mrp": "\u20b9 45.00",
+    "net_quantity": "150 g",
+    "manufacturing_date": "10 NOV 2026",
+    "expiry_date": "09 MAY 2027",
+    "best_before": "09 MAY 2027",
+    "batch_number": "A27316 10:45"
+   }
+  }
+ },
+ {
+  "case_id": "15_aashirvaad_5kg_lowlight",
+  "truth": {
+   "mrp": "286.00",
+   "net_quantity": "5 kg",
+   "batch_number": "23A30206",
+   "manufacturing_date": "02JUN.26",
+   "expiry_date": "30AUG.26",
+   "barcode": "8901725008888"
+  },
+  "verdict": "HUMAN_REVIEW",
+  "fields": {
+   "product_name": {
+    "value": "AASHIRVAAD WHOLE WHEAT ATTA",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "mrp": {
+    "value": "296.00",
+    "status": "REVIEW",
+    "reasons": [
+     "second read disagrees"
+    ]
+   },
+   "mrp_inclusive_tax_statement": {
+    "value": "incl. of all taxes/ (Rs. per kg)",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "unit_sale_price": {
+    "value": "57.20",
+    "status": "REVIEW",
+    "reasons": [
+     "unit price does not match MRP and quantity"
+    ]
+   },
+   "net_quantity": {
+    "value": "5 kg",
+    "status": "REVIEW",
+    "reasons": [
+     "unit price does not match MRP and quantity"
+    ]
+   },
+   "manufacturer_marketer": {
+    "value": "ITC Limited",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer": {
+    "value": "ITC Limited",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "marketed_by": {
+    "value": "ITC Limited",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_address": {
+    "value": "GREEN CENTRE, NO.18, B. ASWADI MAIN ROAD, BENGALURU 560 005.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "marketed_by_address": {
+    "value": "BENGALURU 560 005.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "batch_number": {
+    "value": "23A30206",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturing_date": {
+    "value": "02JUN.26",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription",
+     "second read disagrees"
+    ]
+   },
+   "expiry_date": {
+    "value": "30AUG.26",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription"
+    ]
+   },
+   "best_before": {
+    "value": "30AUG.26",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription"
+    ]
+   },
+   "consumer_care": {
+    "value": "ITCCARES",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_name": {
+    "value": "CONSUMER CARE OFFICE, ITC LIMITED, ITC",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_address": {
+    "value": "GREEN CENTRE, NO.18, B. ASWADI MAIN ROAD, BENGALURU 560 005.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_phone": {
+    "value": "1800 1425 444 444",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "email": {
+    "value": "itccares@itc.in",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "barcode": {
+    "value": "901225 008888",
+    "status": "REVIEW",
+    "reasons": [
+     "barcode check digit is wrong"
+    ]
+   },
+   "product_category": {
+    "value": "WHOLE WHEAT ATTA",
+    "status": "ACCEPT",
+    "reasons": []
+   }
+  },
+  "raw": {
+   "pass_a": "{\n  \"product_name\": \"AASHIRVAAD WHOLE WHEAT ATTA\",\n  \"mrp\": \"296.00\",\n  \"mrp_inclusive_tax_statement\": \"incl. of all taxes/ (Rs. per kg)\",\n  \"unit_sale_price\": \"57.20\",\n  \"net_quantity\": \"5 kg\",\n  \"manufacturer_marketer\": \"ITC Limited\",\n  \"manufacturer\": \"ITC Limited\",\n  \"marketed_by\": \"ITC Limited\",\n  \"manufacturer_address\": \"GREEN CENTRE, NO.18, B. ASWADI MAIN ROAD, BENGALURU 560 005.\",\n  \"marketed_by_address\": \"BENGALURU 560 005.\",\n  \"batch_number\": \"23A30206\",\n  \"manufacturing_date\": \"02JUN.26\",\n  \"expiry_date\": \"30AUG.26\",\n  \"best_before\": \"30AUG.26\",\n  \"consumer_care\": \"ITCCARES\",\n  \"consumer_care_name\": \"CONSUMER CARE OFFICE, ITC LIMITED, ITC\",\n  \"consumer_care_address\": \"GREEN CENTRE, NO.18, B. ASWADI MAIN ROAD, BENGALURU 560 005.\",\n  \"consumer_care_phone\": \"1800 1425 444 444\",\n  \"email\": \"itccares@itc.in\",\n  \"barcode\": \"901225 008888\",\n  \"country_of_origin\": \"NOT_PRESENT\",\n  \"product_category\": \"WHOLE WHEAT ATTA\"\n}",
+   "transcript": "AASHIRVAAD\nWHOLE WHEAT ATTA\nNET WEIGHT: 5 kg\n23A30206\n02JUN.26\n30AUG.26\n296.00\n57.20\n4YX8WYX6\nFOR FEEDBACK / COMPLAINT CONTACT: CONSUMER CARE OFFICE, ITC LIMITED, ITC GREEN CENTRE, NO.18, B. ASWADI MAIN ROAD, BENGALURU 560 005.\nITCcare@itc.in 1800 7 425 444 444\nNot intended for sale in Andhra Pradesh, Telangana, Karnataka, Kerala and Tamil Nadu\nMarketed By: ITC Limited\nStore under cool and dry conditions.\nDo not purchase this pack if tampered with\nLic. No. 10012031000312\n901225 005888",
+   "rechecks": {
+    "mrp": "57.20",
+    "net_quantity": "5 kg",
+    "manufacturing_date": "NOT_PRESENT",
+    "expiry_date": "30AUG.26",
+    "best_before": "30AUG.26",
+    "batch_number": "23A30206"
+   }
+  }
+ },
+ {
+  "case_id": "23_pilgrim_oil_glare",
+  "truth": {
+   "net_quantity": "100 ml",
+   "batch_number": "B77A7908",
+   "manufacturing_date": "06/2026",
+   "expiry_date": "06/2028",
+   "mrp": "395.00"
+  },
+  "verdict": "HUMAN_REVIEW",
+  "fields": {
+   "product_name": {
+    "value": "Hair Oil",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "mrp": {
+    "value": "\u20b9 195.00",
+    "status": "REVIEW",
+    "reasons": [
+     "second read disagrees"
+    ]
+   },
+   "mrp_inclusive_tax_statement": {
+    "value": "incl. of all taxes",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "unit_sale_price": {
+    "value": "\u20b9 1.95/ml",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "net_quantity": {
+    "value": "100 ml",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_marketer": {
+    "value": "Naturis Cosmetics Pvt. Ltd.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer": {
+    "value": "Naturis Cosmetics Pvt. Ltd.",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription"
+    ]
+   },
+   "marketed_by": {
+    "value": "Heavenly Secrets Pvt. Ltd.",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturer_address": {
+    "value": "1-EPiP, SIDCO, Industrial Complex, Barri Brahmana, Samba, J&K, India - 181133",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription"
+    ]
+   },
+   "marketed_by_address": {
+    "value": "74 Technopark, MIDC, Andheri (E), Mumbai, India - 400093",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "batch_number": {
+    "value": "B77A7908",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "manufacturing_date": {
+    "value": "06/01/26",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription",
+     "second read disagrees"
+    ]
+   },
+   "expiry_date": {
+    "value": "06/01/28",
+    "status": "REVIEW",
+    "reasons": [
+     "value not confirmed by independent transcription",
+     "second read disagrees"
+    ]
+   },
+   "consumer_care": {
+    "value": "Customer Care Executive at Marketer's Address",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_name": {
+    "value": "Customer Care Executive at Marketer's Address",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_address": {
+    "value": "Marketer's Address",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "consumer_care_phone": {
+    "value": "+91 74000 97974",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "email": {
+    "value": "hello@discoverpilgrim.com",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "barcode": {
+    "value": "B77A7908",
+    "status": "REVIEW",
+    "reasons": [
+     "barcode contains non-digit characters"
+    ]
+   },
+   "country_of_origin": {
+    "value": "India",
+    "status": "ACCEPT",
+    "reasons": []
+   },
+   "product_category": {
+    "value": "Hair Oil",
+    "status": "ACCEPT",
+    "reasons": []
+   }
+  },
+  "raw": {
+   "pass_a": "{\n  \"product_name\": \"Hair Oil\",\n  \"mrp\": \"\u20b9 195.00\",\n  \"mrp_inclusive_tax_statement\": \"incl. of all taxes\",\n  \"unit_sale_price\": \"\u20b9 1.95/ml\",\n  \"net_quantity\": \"100 ml\",\n  \"manufacturer_marketer\": \"Naturis Cosmetics Pvt. Ltd.\",\n  \"manufacturer\": \"Naturis Cosmetics Pvt. Ltd.\",\n  \"marketed_by\": \"Heavenly Secrets Pvt. Ltd.\",\n  \"manufacturer_address\": \"1-EPiP, SIDCO, Industrial Complex, Barri Brahmana, Samba, J&K, India - 181133\",\n  \"marketed_by_address\": \"74 Technopark, MIDC, Andheri (E), Mumbai, India - 400093\",\n  \"batch_number\": \"B77A7908\",\n  \"manufacturing_date\": \"06/01/26\",\n  \"expiry_date\": \"06/01/28\",\n  \"best_before\": \"NOT_PRESENT\",\n  \"consumer_care\": \"Customer Care Executive at Marketer's Address\",\n  \"consumer_care_name\": \"Customer Care Executive at Marketer's Address\",\n  \"consumer_care_address\": \"Marketer's Address\",\n  \"consumer_care_phone\": \"+91 74000 97974\",\n  \"email\": \"hello@discoverpilgrim.com\",\n  \"barcode\": \"B77A7908\",\n  \"country_of_origin\": \"India\",\n  \"product_category\": \"Hair Oil\"\n}",
+   "transcript": "Hair Oil\nNet Qty: 100 ml\nBatch No., Mfg. date,\nUse before, MRP: \u20b9 (net of all taxes)\nUSP per ml: \u20b9, See below\nB77A7908\n06/01/26\n06/01/28\nRs. 195.00\nRs. 1.95/ml",
+   "rechecks": {
+    "mrp": "NOT_PRESENT",
+    "net_quantity": "100 ml",
+    "manufacturing_date": "NOT_PRESENT",
+    "expiry_date": "NOT_PRESENT",
+    "best_before": "NOT_PRESENT",
+    "batch_number": "B77A7908"
+   }
+  }
+ },
+ {
+  "case_id": "05_horlicks_500g_blur",
+  "truth": {
+   "mrp": "264.00",
+   "net_quantity": "500 g",
+   "manufacturing_date": "17/10/26",
+   "expiry_date": "16/10/27"
+  },
+  "verdict": "HUMAN_REVIEW",
+  "fields": {
+   "product_name": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "mrp": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "mrp_inclusive_tax_statement": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "unit_sale_price": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "net_quantity": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "manufacturer_marketer": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "manufacturer": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "marketed_by": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "manufacturer_address": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "marketed_by_address": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "batch_number": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "manufacturing_date": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "expiry_date": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "best_before": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "consumer_care": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "consumer_care_name": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "consumer_care_address": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "consumer_care_phone": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "email": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "barcode": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "country_of_origin": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   },
+   "product_category": {
+    "value": "",
+    "status": "ABSTAIN",
+    "reasons": [
+     "model abstained: text not readable"
+    ]
+   }
+  },
+  "raw": {
+   "pass_a": "{\"product_name\": \"ABSTAIN_UNREADABLE\", \"mrp\": \"ABSTAIN_UNREADABLE\", \"mrp_inclusive_tax_statement\": \"ABSTAIN_UNREADABLE\", \"unit_sale_price\": \"ABSTAIN_UNREADABLE\", \"net_quantity\": \"ABSTAIN_UNREADABLE\", \"manufacturer_marketer\": \"ABSTAIN_UNREADABLE\", \"manufacturer\": \"ABSTAIN_UNREADABLE\", \"marketed_by\": \"ABSTAIN_UNREADABLE\", \"manufacturer_address\": \"ABSTAIN_UNREADABLE\", \"marketed_by_address\": \"ABSTAIN_UNREADABLE\", \"batch_number\": \"ABSTAIN_UNREADABLE\", \"manufacturing_date\": \"ABSTAIN_UNREADABLE\", \"expiry_date\": \"ABSTAIN_UNREADABLE\", \"best_before\": \"ABSTAIN_UNREADABLE\", \"consumer_care\": \"ABSTAIN_UNREADABLE\", \"consumer_care_name\": \"ABSTAIN_UNREADABLE\", \"consumer_care_address\": \"ABSTAIN_UNREADABLE\", \"consumer_care_phone\": \"ABSTAIN_UNREADABLE\", \"email\": \"ABSTAIN_UNREADABLE\", \"barcode\": \"ABSTAIN_UNREADABLE\", \"country_of_origin\": \"ABSTAIN_UNREADABLE\", \"product_category\": \"ABSTAIN_UNREADABLE\"}",
+   "transcript": "[unreadable]\n[unreadable]\n[unreadable]\n[unreadable]\n[unreadable]\n[unreadable]\n[unreadable]\n[unreadable]",
+   "rechecks": {
+    "mrp": "ABSTAIN_UNREADABLE",
+    "net_quantity": "ABSTAIN_UNREADABLE",
+    "manufacturing_date": "ABSTAIN_UNREADABLE",
+    "expiry_date": "ABSTAIN_UNREADABLE",
+    "best_before": "ABSTAIN_UNREADABLE",
+    "batch_number": "ABSTAIN_UNREADABLE"
+   }
+  }
+ }
+]
